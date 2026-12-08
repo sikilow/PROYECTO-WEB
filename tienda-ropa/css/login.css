@@ -1,0 +1,117 @@
+/* ===== Estilos de la página de login ===== */
+/* Usa los mismos colores de la tienda:
+   rosa fuerte #ea2765 · rosa #f55287 · rosa claro #ffbad0 · blanco #fffefe */
+
+body {
+    margin: 0;
+    background-color: #ffbad0;
+    color: #1a1a1a;
+    font-family: Arial, sans-serif;
+}
+
+a {
+    color: #ea2765;
+    text-decoration: none;
+}
+
+/* Barra de promoción */
+.promo {
+    padding: 10px;
+    background-color: #ea2765;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.promo p {
+    margin: 0;
+}
+
+/* Contenedor que centra la caja */
+.contenedor {
+    padding: 50px 20px;
+}
+
+/* Caja blanca del login */
+.caja-login {
+    width: 320px;
+    margin: 0 auto;
+    padding: 40px;
+
+    background-color: #fffefe;
+    border-top: 6px solid #ea2765;
+    text-align: center;
+}
+
+.logo {
+    height: 90px;
+}
+
+.caja-login h1 {
+    margin: 10px 0 25px 0;
+    color: #ea2765;
+    font-size: 26px;
+}
+
+/* Formulario */
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: left;
+}
+
+input {
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 18px;
+    padding: 12px;
+
+    border: 1px solid #f55287;
+    font-size: 15px;
+}
+
+input:focus {
+    outline: none;
+    border: 2px solid #ea2765;
+}
+
+.boton {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 20px;
+
+    background-color: #ea2765;
+    color: white;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.boton:hover {
+    background-color: #f55287;
+}
+
+/* Enlaces de abajo */
+.enlace {
+    display: block;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.enlace:hover,
+.registro a:hover {
+    text-decoration: underline;
+}
+
+.registro {
+    margin: 0 0 12px 0;
+    font-size: 14px;
+}
+
+.registro a {
+    font-weight: bold;
+}

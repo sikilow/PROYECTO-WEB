@@ -1,0 +1,184 @@
+/* ===== Estilos de la página de inicio ===== */
+/* Colores de la tienda:
+   rosa fuerte  #ea2765
+   rosa         #f55287
+   rosa claro   #ffbad0
+   blanco       #fffefe
+   texto        #1a1a1a  */
+
+body {
+    margin: 0;
+    background-color: #fffefe;
+    color: #1a1a1a;
+    font-family: Arial, sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Barra de promoción */
+.promo {
+    padding: 10px;
+    background-color: #ea2765;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.promo p {
+    margin: 0;
+}
+
+/* Encabezado */
+.encabezado {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 10px 24px;
+
+    border-bottom: 1px solid #ffbad0;
+}
+
+.logo img {
+    height: 80px;
+}
+
+.menu a {
+    margin: 0 15px;
+    color: #777;
+    font-size: 16px;
+}
+
+.menu a:hover {
+    color: #ea2765;
+}
+
+.menu a.activo {
+    color: #1a1a1a;
+    font-weight: bold;
+}
+
+.boton-login {
+    padding: 10px 20px;
+
+    border: 2px solid #ea2765;
+    color: #ea2765;
+    font-weight: bold;
+}
+
+.boton-login:hover {
+    background-color: #ea2765;
+    color: white;
+}
+
+/* Banner principal */
+.banner {
+    padding: 100px 40px;
+
+    background-color: #f55287;
+    color: white;
+}
+
+.banner h1 {
+    margin: 0 0 10px 0;
+    font-size: 44px;
+}
+
+.banner p {
+    margin: 0 0 25px 0;
+    font-size: 18px;
+}
+
+.boton {
+    display: inline-block;
+    padding: 14px 28px;
+
+    background-color: white;
+    color: #ea2765;
+    font-weight: bold;
+}
+
+.boton:hover {
+    background-color: #ea2765;
+    color: white;
+}
+
+/* Secciones (categorías y productos) */
+.seccion {
+    padding: 40px 24px;
+}
+
+.seccion h2 {
+    margin: 0 0 25px 0;
+    color: #ea2765;
+    font-size: 28px;
+}
+
+/* Categorías */
+.categorias {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.categoria {
+    width: 200px;
+    padding: 40px 0;
+
+    background-color: #ffbad0;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.categoria:hover {
+    background-color: #ea2765;
+    color: white;
+}
+
+/* Productos */
+.productos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.producto {
+    width: 220px;
+}
+
+.producto-imagen {
+    height: 290px;
+    margin-bottom: 10px;
+
+    background-color: #ffbad0;
+}
+
+.producto h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: normal;
+}
+
+.producto p {
+    margin: 5px 0 0 0;
+    color: #f55287;
+    font-weight: bold;
+}
+
+/* Pie de página */
+.pie {
+    padding: 30px;
+
+    background-color: #ffbad0;
+    font-size: 14px;
+    text-align: center;
+}
+
+.pie img {
+    height: 100px;
+}
