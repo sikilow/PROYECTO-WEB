@@ -4,6 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>PakaModa | Boutique femenina</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -21,11 +24,12 @@
     </a>
 
     <nav class="nav" aria-label="Categorías">
-      <a href="#" class="active">MUJER</a>
-      <a href="#">VESTIDOS</a>
-      <a href="#">BLUSAS</a>
-      <a href="pages/accesorios.html">ACCESORIOS</a>
-      <a href="#">BEAUTY</a>
+      <a href="#bienvenida" class="active" data-ir="inicio">INICIO</a>
+      <a href="#seccion-menu" data-ir="ropa">ROPA</a>
+      <a href="#seccion-menu" data-ir="zapatos">ZAPATOS</a>
+      <a href="#seccion-menu" data-ir="accesorios">ACCESORIOS</a>
+      <a href="pages/vestidos.html">VESTIDOS</a>
+      <a href="pages/blusas.html">BLUSAS</a>
     </nav>
 
     <div class="icons">
@@ -44,14 +48,33 @@
     </div>
   </header>
 
-  <!-- Menú lateral + banner (como el menú de ACCESORIOS de H&M) -->
-  <section class="mega">
+  <!-- Pantalla de bienvenida a pantalla completa -->
+  <section id="bienvenida" class="hero-full" aria-label="Bienvenida a PakaModa">
+    <div class="hero-full__deco hero-full__deco--uno" aria-hidden="true"></div>
+    <div class="hero-full__deco hero-full__deco--dos" aria-hidden="true"></div>
+
+    <div class="hero-full__caja">
+      <span class="hero-full__etiqueta">✧ PAKA MODA BOUTIQUE ✧</span>
+      <h1>Bienvenida a <span>PakaModa</span></h1>
+      <p>Estilos pensados para que destaques</p>
+
+      <div class="hero-full__botones">
+        <button type="button" class="btn hero-btn" data-ir="accesorios">ACCESORIOS</button>
+        <button type="button" class="btn hero-btn" data-ir="zapatos">ZAPATOS</button>
+        <button type="button" class="btn hero-btn" data-ir="ropa">ROPA</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menú dinámico + banner (cambia según Accesorios / Zapatos / Ropa y regresa con la flecha) -->
+  <section id="seccion-menu" class="mega" aria-label="Menú de categorías">
     <aside class="mega__menu">
       <div class="mega__title">
-        <button aria-label="Volver">&larr;</button>
-        <span>ACCESORIOS</span>
+        <button type="button" id="btnVolverBienvenida" aria-label="Regresar a bienvenida">&larr;</button>
+        <span id="tituloMenuDinamico">ACCESORIOS</span>
       </div>
-      <ul>
+
+      <ul id="listaMenuDinamica">
         <li><a href="pages/accesorios.html">VER TODO</a></li>
         <li><a href="pages/bolsas.html">BOLSOS Y CARTERAS</a></li>
         <li><a href="pages/joyeria.html">JOYERÍA</a></li>
@@ -71,14 +94,25 @@
 
     <div class="mega__banner">
       <div class="banner__text">
-        <h1>Nueva colección</h1>
-        <p>Piezas que te hacen sentir increíble.</p>
-        <a href="#" class="btn">Comprar ahora</a>
+        <h2 id="tituloBannerDinamico">Nueva colección</h2>
+        <p id="textoBannerDinamico">Piezas que te hacen sentir increíble.</p>
+        <a id="enlaceBannerDinamico" href="pages/accesorios.html" class="btn">Ver todo</a>
       </div>
-      <a href="#" class="banner__next" aria-label="Siguiente">&rarr;</a>
+      <a id="flechaBannerDinamico" href="pages/accesorios.html" class="banner__next" aria-label="Siguiente">&rarr;</a>
     </div>
   </section>
 
+
+  <!-- Barrita llamativa de zapatos -->
+  <section class="zapato-strip" aria-label="Promoción de zapatos">
+    <div class="zapato-strip__texto">
+      <span class="zapato-strip__tag">NUEVA LÍNEA EN ZAPATOS</span>
+      <p>Tacones, sandalias, botas y plataforma que elevan cualquier look.</p>
+    </div>
+    <a href="pages/zapatos.html" class="btn">Explorar zapatos &rarr;</a>
+  </section>
+
+  
   <!-- Productos -->
   <main class="products">
     <h2>Lo más nuevo</h2>
@@ -111,6 +145,6 @@
     <p>&copy; 2026 PakaModa · Boutique femenina</p>
   </footer>
 
-<script src="js/main.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>

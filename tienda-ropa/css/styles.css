@@ -167,3 +167,179 @@ button { background: none; border: 0; cursor: pointer; font: inherit; color: inh
 .subnav a { white-space: nowrap; padding: 8px 16px; border: 1px solid var(--rosa-claro); border-radius: 999px; font-size: 14px; }
 .subnav a:hover { border-color: var(--rosa); color: var(--rosa-fuerte); }
 .subnav a.on { background: var(--rosa-fuerte); border-color: var(--rosa-fuerte); color: var(--blanco); }
+
+
+/* ===== Portada editorial de bienvenida ===== */
+html {
+  scroll-behavior: smooth;
+}
+
+.hero-full {
+  min-height: calc(100vh - 140px);
+  display: flex;
+  align-items: center;
+  padding: 64px 40px;
+  background: linear-gradient(125deg, #fff5f8 0%, var(--rosa-claro) 65%, var(--rosa) 100%);
+  border-bottom: 1px solid var(--rosa-claro);
+}
+
+.hero-full__caja {
+  max-width: 680px;
+}
+
+.hero-full__etiqueta {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2.2px;
+  text-transform: uppercase;
+  color: var(--rosa-fuerte);
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--rosa-fuerte);
+  margin-bottom: 22px;
+}
+
+.hero-full h1 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 62px;
+  font-weight: 700;
+  line-height: 1.05;
+  color: var(--texto);
+  margin-bottom: 18px;
+}
+
+.hero-full h1 span {
+  font-style: italic;
+  font-weight: 600;
+  color: var(--rosa-fuerte);
+}
+
+.hero-full p {
+  font-size: 18px;
+  line-height: 1.55;
+  color: #2c2026;
+  max-width: 520px;
+  margin-bottom: 32px;
+}
+
+.hero-full__botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.hero-btn--outline {
+  background: transparent;
+  color: var(--texto);
+  border: 1px solid var(--texto);
+}
+
+.hero-btn--outline:hover {
+  background: var(--texto);
+  color: var(--blanco);
+}
+
+.mega {
+  scroll-margin-top: 20px;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.mega.cambiando {
+  opacity: 0.45;
+  transform: translateY(6px);
+}
+
+/* Barrita llamativa de zapatos */
+.zapato-strip {
+  margin-top: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px 24px;
+  background: linear-gradient(90deg, var(--rosa-fuerte), var(--rosa));
+  color: var(--blanco);
+  border-top: 1px solid var(--rosa-claro);
+  border-bottom: 1px solid var(--rosa-claro);
+}
+
+.zapato-strip__texto {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.zapato-strip__tag {
+  background: var(--blanco);
+  color: var(--rosa-fuerte);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+}
+
+.zapato-strip__texto p {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+@media (max-width: 900px) {
+  .hero-full {
+    padding: 44px 24px;
+    min-height: auto;
+  }
+
+  .hero-full h1 {
+    font-size: 40px;
+  }
+
+  .zapato-strip {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* Barrita llamativa de zapatos */
+.zapato-strip {
+  margin-top: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px 24px;
+  background: linear-gradient(90deg, var(--rosa-fuerte), var(--rosa));
+  color: var(--blanco);
+  border-top: 1px solid var(--rosa-claro);
+  border-bottom: 1px solid var(--rosa-claro);
+}
+
+.zapato-strip__texto {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.zapato-strip__tag {
+  background: var(--blanco);
+  color: var(--rosa-fuerte);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+}
+
+.zapato-strip__texto p {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+@media (max-width: 900px) {
+  .zapato-strip {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
