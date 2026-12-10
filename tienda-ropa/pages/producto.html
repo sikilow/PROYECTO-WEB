@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Detalle del producto | PakaModa</title>
+
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/producto.css">
+</head>
+
+<body>
+
+    <!-- Barra de promoción -->
+    <div class="promo">
+        <p>¡Encuentra tu estilo con PakaModa!</p>
+    </div>
+
+    <!-- Encabezado -->
+    <header class="header">
+
+        <a href="../index.html" class="logo">
+            <img src="../assets/img/logo.png" alt="PakaModa">
+        </a>
+
+        <nav class="nav">
+            <a href="../index.html">INICIO</a>
+            <a href="catalogo.html?categoria=mujer">MUJER</a>
+            <a href="catalogo.html?categoria=zapatos">ZAPATOS</a>
+            <a href="catalogo.html?categoria=accesorios">ACCESORIOS</a>
+        </nav>
+
+        <div class="icons">
+
+            <a href="catalogo.html" aria-label="Buscar">
+                <svg viewBox="0 0 24 24">
+                    <circle cx="11" cy="11" r="7"/>
+                    <path d="M21 21l-5-5"/>
+                </svg>
+            </a>
+
+            <a href="login.html" aria-label="Mi cuenta">
+                <svg viewBox="0 0 24 24">
+                    <circle cx="12" cy="8" r="4"/>
+                    <path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/>
+                </svg>
+            </a>
+
+            <a href="favoritos.html" aria-label="Favoritos">
+                <svg viewBox="0 0 24 24">
+                    <path d="M12 21s-8-5.4-8-11a4.5 4.5 0 018-2.8A4.5 4.5 0 0120 10c0 5.6-8 11-8 11z"/>
+                </svg>
+            </a>
+
+            <a href="carrito.html" aria-label="Carrito">
+                <svg viewBox="0 0 24 24">
+                    <path d="M5 8h14l1 13H4L5 8z"/>
+                    <path d="M9 8V6a3 3 0 016 0v2"/>
+                </svg>
+            </a>
+
+        </div>
+
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="catalog">
+
+        <!-- Ruta de navegación -->
+        <div class="breadcrumb">
+            <a href="../index.html">Inicio</a> /
+            <a href="catalogo.html">Catálogo</a> /
+            <span id="ruta-producto">Producto</span>
+        </div>
+
+        <!-- Detalle del producto -->
+        <section id="detalle-producto" class="detalle-producto">
+
+            <!-- Fotografía -->
+            <div class="producto-fotografia">
+
+                <img id="imagen-producto"
+                     alt="Fotografía del producto"
+                     hidden>
+
+                <div id="sin-imagen" class="sin-imagen">
+                    Imagen próximamente
+                </div>
+
+                <span id="etiqueta-nuevo"
+                      class="producto-etiqueta"
+                      hidden>
+                    Nuevo
+                </span>
+
+            </div>
+
+            <!-- Información -->
+            <div class="producto-informacion">
+
+                <p id="categoria-producto"
+                   class="producto-categoria">
+                    COLECCIÓN PAKAMODA
+                </p>
+
+                <h1 id="nombre-producto">
+                    Nombre del producto
+                </h1>
+
+                <p id="precio-producto"
+                   class="producto-precio">
+                    $0.00
+                </p>
+
+                <p id="descripcion-producto"
+                   class="producto-descripcion">
+                    Descripción del producto.
+                </p>
+
+                <hr>
+
+                <!-- Selección de talla -->
+                <div id="seccion-tallas">
+
+                    <h3>Selecciona tu talla</h3>
+
+                    <div id="lista-tallas"
+                         class="lista-tallas">
+                    </div>
+
+                    <p id="mensaje-talla"
+                       class="mensaje-error"
+                       hidden>
+                        Selecciona una talla para continuar.
+                    </p>
+
+                </div>
+
+                <!-- Selección de cantidad -->
+                <div class="seccion-cantidad">
+
+                    <h3>Cantidad</h3>
+
+                    <div class="selector-cantidad">
+
+                        <button type="button"
+                                id="disminuir-cantidad"
+                                aria-label="Disminuir cantidad">
+                            -
+                        </button>
+
+                        <input type="number"
+                               id="cantidad-producto"
+                               value="1"
+                               min="1"
+                               max="10"
+                               aria-label="Cantidad"
+                               readonly>
+
+                        <button type="button"
+                                id="aumentar-cantidad"
+                                aria-label="Aumentar cantidad">
+                            +
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- Acciones -->
+                <div class="producto-acciones">
+
+                    <button type="button"
+                            id="agregar-carrito"
+                            class="btn-carrito">
+                        Agregar al carrito
+                    </button>
+
+                    <button type="button"
+                            id="agregar-favoritos"
+                            class="btn-favoritos"
+                            aria-pressed="false">
+
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12 21s-8-5.4-8-11a4.5 4.5 0 018-2.8A4.5 4.5 0 0120 10c0 5.6-8 11-8 11z"/>
+                        </svg>
+
+                        <span id="texto-favoritos">
+                            Guardar en favoritos
+                        </span>
+
+                    </button>
+
+                </div>
+
+                <!-- Mensaje de confirmación -->
+                <p id="mensaje-confirmacion"
+                   class="mensaje-confirmacion"
+                   role="status"
+                   hidden>
+                </p>
+
+                <a id="regresar-catalogo"
+                   href="catalogo.html"
+                   class="regresar-catalogo">
+                    ← Regresar al catálogo
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Producto inexistente -->
+        <section id="producto-no-encontrado"
+                 class="producto-no-encontrado"
+                 hidden>
+
+            <h2>Producto no encontrado</h2>
+
+            <p>
+                El producto que buscas no está disponible.
+            </p>
+
+            <a href="catalogo.html" class="btn">
+                Regresar al catálogo
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="footer">
+
+        <img src="../assets/img/logo.png" alt="PakaModa">
+
+        <p>&copy; 2026 PakaModa · Boutique femenina</p>
+
+    </footer>
+
+    <!-- Datos y funcionalidades -->
+    <script src="../data/productos.js"></script>
+    <script src="../js/producto.js"></script>
+
+</body>
+</html>

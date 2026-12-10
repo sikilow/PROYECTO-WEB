@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mis favoritos | PakaModa</title>
+
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/favoritos.css">
+</head>
+
+<body>
+
+    <!-- Barra de promoción -->
+    <div class="promo">
+        <p>¡Encuentra tu estilo con PakaModa!</p>
+    </div>
+
+    <!-- Encabezado -->
+    <header class="header">
+
+        <a href="../index.html" class="logo">
+            <img src="../assets/img/logo.png" alt="PakaModa">
+        </a>
+
+        <nav class="nav">
+            <a href="../index.html">INICIO</a>
+            <a href="catalogo.html?categoria=mujer">MUJER</a>
+            <a href="catalogo.html?categoria=zapatos">ZAPATOS</a>
+            <a href="catalogo.html?categoria=accesorios">ACCESORIOS</a>
+        </nav>
+
+        <div class="icons">
+
+            <a href="catalogo.html" aria-label="Buscar">
+                <svg viewBox="0 0 24 24">
+                    <circle cx="11" cy="11" r="7"/>
+                    <path d="M21 21l-5-5"/>
+                </svg>
+            </a>
+
+            <a href="login.html" aria-label="Mi cuenta">
+                <svg viewBox="0 0 24 24">
+                    <circle cx="12" cy="8" r="4"/>
+                    <path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/>
+                </svg>
+            </a>
+
+            <a href="favoritos.html"
+               class="icono-activo"
+               aria-label="Favoritos">
+                <svg viewBox="0 0 24 24">
+                    <path d="M12 21s-8-5.4-8-11a4.5 4.5 0 018-2.8A4.5 4.5 0 0120 10c0 5.6-8 11-8 11z"/>
+                </svg>
+            </a>
+
+            <a href="carrito.html" aria-label="Carrito">
+                <svg viewBox="0 0 24 24">
+                    <path d="M5 8h14l1 13H4L5 8z"/>
+                    <path d="M9 8V6a3 3 0 016 0v2"/>
+                </svg>
+            </a>
+
+        </div>
+
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="catalog">
+
+        <div class="breadcrumb">
+            <a href="../index.html">Inicio</a> /
+            <span>Mis favoritos</span>
+        </div>
+
+        <!-- Banner -->
+        <section class="favoritos-banner">
+
+            <svg viewBox="0 0 24 24">
+                <path d="M12 21s-8-5.4-8-11a4.5 4.5 0 018-2.8A4.5 4.5 0 0120 10c0 5.6-8 11-8 11z"/>
+            </svg>
+
+            <h1>Mis favoritos</h1>
+
+            <p>Guarda todo lo que amas en un solo lugar.</p>
+
+        </section>
+
+        <!-- Encabezado de productos -->
+        <div class="favoritos-encabezado">
+
+            <div>
+                <h2>Productos guardados</h2>
+
+                <p id="contador-favoritos">
+                    0 productos
+                </p>
+            </div>
+
+            <button id="eliminar-todos"
+                    class="btn-eliminar-todos"
+                    type="button"
+                    hidden>
+                Eliminar todos
+            </button>
+
+        </div>
+
+        <!-- Productos favoritos -->
+        <div id="lista-favoritos" class="grid">
+        </div>
+
+        <!-- Mensaje cuando no hay favoritos -->
+        <section id="favoritos-vacios"
+                 class="favoritos-vacios"
+                 hidden>
+
+            <svg viewBox="0 0 24 24">
+                <path d="M12 21s-8-5.4-8-11a4.5 4.5 0 018-2.8A4.5 4.5 0 0120 10c0 5.6-8 11-8 11z"/>
+            </svg>
+
+            <h2>Aún no tienes favoritos</h2>
+
+            <p>
+                Explora nuestro catálogo y guarda los
+                productos que más te gusten.
+            </p>
+
+            <a href="catalogo.html"
+               class="btn-explorar">
+                Explorar catálogo
+            </a>
+
+        </section>
+
+        <!-- Mensaje de confirmación -->
+        <p id="mensaje-favoritos"
+           class="mensaje-favoritos"
+           role="status"
+           hidden>
+        </p>
+
+        <!-- Regresar al catálogo -->
+        <div class="favoritos-regresar">
+
+            <a href="catalogo.html">
+                ← Seguir comprando
+            </a>
+
+        </div>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="footer">
+
+        <img src="../assets/img/logo.png" alt="PakaModa">
+
+        <p>&copy; 2026 PakaModa · Boutique femenina</p>
+
+    </footer>
+
+    <!-- Datos y funcionalidades -->
+    <script src="../data/productos.js"></script>
+    <script src="../js/favoritos.js"></script>
+
+</body>
+</html>

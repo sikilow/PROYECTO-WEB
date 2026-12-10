@@ -1,10 +1,21 @@
-/* ===== Estilos de la página de login ===== */
-/* Usa los mismos colores de la tienda:
-   rosa fuerte #ea2765 · rosa #f55287 · rosa claro #ffbad0 · blanco #fffefe */
+/* =========================================
+   PAKAMODA - INICIO DE SESIÓN Y REGISTRO
+   ========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
 
 body {
     margin: 0;
-    background-color: #ffbad0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(135deg, #ffbad0, #fff5f8);
     color: #1a1a1a;
     font-family: Arial, sans-serif;
 }
@@ -15,8 +26,9 @@ a {
 }
 
 /* Barra de promoción */
+
 .promo {
-    padding: 10px;
+    padding: 12px 15px;
     background-color: #ea2765;
     color: white;
     font-size: 14px;
@@ -28,76 +40,133 @@ a {
     margin: 0;
 }
 
-/* Contenedor que centra la caja */
+/* Contenedor principal */
+
 .contenedor {
-    padding: 50px 20px;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
 }
 
-/* Caja blanca del login */
-.caja-login {
-    width: 320px;
-    margin: 0 auto;
-    padding: 40px;
+/* Caja de inicio de sesión */
 
+.caja-login {
+    width: 100%;
+    max-width: 440px;
+    padding: 35px 40px;
     background-color: #fffefe;
     border-top: 6px solid #ea2765;
+    border-radius: 18px;
+    box-shadow: 0 10px 35px rgba(180, 40, 90, 0.12);
     text-align: center;
 }
 
 .logo {
-    height: 90px;
+    height: 100px;
+    max-width: 100%;
+    object-fit: contain;
 }
 
 .caja-login h1 {
-    margin: 10px 0 25px 0;
+    margin: 15px 0 10px;
     color: #ea2765;
-    font-size: 26px;
+    font-size: 28px;
 }
 
-/* Formulario */
+.subtitulo {
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0 0 25px;
+}
+
+/* Formularios */
+
 label {
     display: block;
-    margin-bottom: 6px;
+    margin-bottom: 8px;
     font-size: 14px;
     font-weight: bold;
     text-align: left;
+    color: #333333;
 }
 
 input {
     width: 100%;
-    box-sizing: border-box;
-    margin-bottom: 18px;
-    padding: 12px;
-
-    border: 1px solid #f55287;
-    font-size: 15px;
+    margin-bottom: 20px;
+    padding: 14px;
+    border: 1px solid #e5bdcb;
+    border-radius: 8px;
+    background-color: #ffffff;
+    font-family: inherit;
+    font-size: 14px;
+    transition: 0.2s;
 }
 
 input:focus {
     outline: none;
-    border: 2px solid #ea2765;
+    border-color: #ea2765;
+    box-shadow: 0 0 0 3px #fce4ec;
 }
 
-.boton {
-    width: 100%;
-    padding: 14px;
-    margin-bottom: 20px;
+input::placeholder {
+    color: #999999;
+}
 
+/* Botón principal */
+
+.boton {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
     background-color: #ea2765;
     color: white;
     border: none;
-    font-size: 16px;
+    border-radius: 8px;
+    font-size: 15px;
     font-weight: bold;
+    font-family: inherit;
     cursor: pointer;
+    transition: 0.2s;
 }
 
 .boton:hover {
-    background-color: #f55287;
+    background-color: #c91c52;
 }
 
-/* Enlaces de abajo */
+.boton-enlace {
+    text-align: center;
+}
+
+/* Botones secundarios */
+
+.boton-secundario {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 12px;
+    background-color: #ffffff;
+    color: #ea2765;
+    border: 1px solid #ea2765;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.boton-secundario:hover {
+    background-color: #fff0f5;
+}
+
+/* Enlaces inferiores */
+
 .enlace {
     display: block;
+    margin-top: 18px;
     margin-bottom: 12px;
     font-size: 14px;
 }
@@ -108,10 +177,114 @@ input:focus {
 }
 
 .registro {
-    margin: 0 0 12px 0;
+    margin: 0 0 15px;
     font-size: 14px;
+    color: #555555;
 }
 
 .registro a {
     font-weight: bold;
+}
+
+/* Perfil del usuario */
+
+.icono-cuenta {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80px;
+    height: 80px;
+    margin: 15px auto;
+    background-color: #fff0f5;
+    color: #ea2765;
+    border-radius: 50%;
+}
+
+.icono-cuenta svg {
+    width: 42px;
+    height: 42px;
+}
+
+#nombre-usuario {
+    font-size: 21px;
+    margin: 15px 0 8px;
+    overflow-wrap: anywhere;
+}
+
+#correo-usuario {
+    font-size: 14px;
+    color: #777777;
+    margin-bottom: 20px;
+    overflow-wrap: anywhere;
+}
+
+#cerrar-sesion {
+    margin-top: 20px;
+}
+
+/* Mensajes de validación */
+
+.mensaje-login {
+    padding: 13px;
+    margin: 15px 0;
+    border-radius: 8px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.mensaje-login.error {
+    background-color: #ffebee;
+    color: #c62828;
+    border: 1px solid #ffcdd2;
+}
+
+.mensaje-login.exito {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+    border: 1px solid #c8e6c9;
+}
+
+/* Aviso de demostración */
+
+.aviso-demo {
+    border-top: 1px solid #eadce1;
+    padding-top: 15px;
+    margin: 20px 0 0;
+    color: #999999;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+/* Pie de página */
+
+.footer-login {
+    text-align: center;
+    padding: 20px;
+    color: #8b4960;
+    font-size: 13px;
+}
+
+/* Diseño adaptable */
+
+@media (max-width: 500px) {
+
+    .contenedor {
+        padding: 25px 15px;
+    }
+
+    .caja-login {
+        padding: 25px;
+    }
+
+    .caja-login h1 {
+        font-size: 25px;
+    }
+
+    .logo {
+        height: 85px;
+    }
+
+    .promo {
+        font-size: 12px;
+    }
 }

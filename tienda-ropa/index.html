@@ -1,89 +1,211 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PakaModa | Boutique femenina</title>
-  <link rel="stylesheet" href="css/index.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PakaModa | Boutique femenina</title>
+    <link rel="stylesheet" href="css/index.css">
 </head>
+
 <body>
 
-  <!-- Barra de promoción -->
-  <div class="promo">
-    <p>-20% EN 5 O -15% EN 4 PIEZAS</p>
-  </div>
-
-  <!-- Encabezado -->
-  <header class="encabezado">
-    <a href="index.html" class="logo">
-      <img src="assets/img/logo.png" alt="PakaModa Boutique Femenina">
-    </a>
-
-    <nav class="menu">
-      <a href="index.html" class="activo">INICIO</a>
-      <a href="pages/mujer.html">ROPA</a>
-      <a href="#">VESTIDOS</a>
-      <a href="#">BLUSAS</a>
-      <a href="pages/zapatos.html">ZAPATOS</a>
-      <a href="pages/menu-accesorios.html">ACCESORIOS</a>
-      <a href="#">BEAUTY</a>
-    </nav>
-
-    <a href="pages/login.html" class="boton-login">Iniciar sesión</a>
-  </header>
-
-  <!-- Banner principal -->
-  <section class="banner">
-    <h1>Nueva colección</h1>
-    <p>Piezas que te hacen sentir increíble.</p>
-    <a href="pages/accesorios.html" class="boton">Comprar ahora</a>
-  </section>
-
-  <!-- Categorías -->
-  <section class="seccion">
-    <h2>Categorías</h2>
-    <div class="categorias">
-      <a href="pages/mujer.html" class="categoria">Ropa</a>
-      <a href="#" class="categoria">Vestidos</a>
-      <a href="#" class="categoria">Blusas</a>
-      <a href="pages/zapatos.html" class="categoria">Zapatos</a>
-      <a href="pages/menu-accesorios.html" class="categoria">Accesorios</a>
-      <a href="#" class="categoria">Beauty</a>
+    <!-- Barra de promoción -->
+    <div class="promo">
+        <p>¡Descubre las nuevas tendencias en PakaModa!</p>
     </div>
-  </section>
 
-  <!-- Productos -->
-  <section class="seccion">
-    <h2>Lo más nuevo</h2>
-    <div class="productos">
-      <div class="producto">
-        <div class="producto-imagen"></div>
-        <h3>Vestido floral</h3>
-        <p>$499.00</p>
-      </div>
-      <div class="producto">
-        <div class="producto-imagen"></div>
-        <h3>Blusa de satén</h3>
-        <p>$329.00</p>
-      </div>
-      <div class="producto">
-        <div class="producto-imagen"></div>
-        <h3>Bolso rosa</h3>
-        <p>$399.00</p>
-      </div>
-      <div class="producto">
-        <div class="producto-imagen"></div>
-        <h3>Falda plisada</h3>
-        <p>$379.00</p>
-      </div>
-    </div>
-  </section>
+    <!-- Encabezado -->
+    <header class="encabezado">
 
-  <!-- Pie de página -->
-  <footer class="pie">
-    <img src="assets/img/logo.png" alt="PakaModa">
-    <p>&copy; 2026 PakaModa · Boutique femenina</p>
-  </footer>
+        <a href="index.html" class="logo">
+            <img src="assets/img/logo.png" alt="PakaModa Boutique Femenina">
+        </a>
+
+        <nav class="menu">
+            <a href="index.html" class="activo">INICIO</a>
+            <a href="pages/catalogo.html?categoria=mujer">MUJER</a>
+            <a href="pages/catalogo.html?categoria=zapatos">ZAPATOS</a>
+            <a href="pages/catalogo.html?categoria=accesorios">ACCESORIOS</a>
+        </nav>
+
+        <!-- Accesos rápidos -->
+        <div class="acciones">
+
+            <a href="pages/catalogo.html" title="Buscar productos" aria-label="Buscar productos">
+                <svg viewBox="0 0 24 24">
+                    <circle cx="11" cy="11" r="7"/>
+                    <path d="m16 16 5 5"/>
+                </svg>
+            </a>
+
+            <a href="pages/login.html" title="Mi cuenta" aria-label="Mi cuenta">
+                <svg viewBox="0 0 24 24">
+                    <circle cx="12" cy="8" r="4"/>
+                    <path d="M4 21v-2a8 8 0 0 1 16 0v2"/>
+                </svg>
+            </a>
+
+            <a href="pages/favoritos.html" title="Mis favoritos" aria-label="Mis favoritos">
+                <svg viewBox="0 0 24 24">
+                    <path d="M12 21S3 15 3 9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 6-9 12-9 12z"/>
+                </svg>
+            </a>
+
+            <a href="pages/carrito.html" title="Mi carrito" aria-label="Mi carrito">
+                <svg viewBox="0 0 24 24">
+                    <path d="M4 7h16l1 14H3L4 7z"/>
+                    <path d="M8 9V6a4 4 0 0 1 8 0v3"/>
+                </svg>
+                <span id="contador-carrito" class="contador-carrito">0</span>
+            </a>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <!-- Banner principal -->
+        <section class="banner">
+
+            <div class="banner-contenido">
+                <span class="banner-etiqueta">NUEVA COLECCIÓN</span>
+
+                <h1>Encuentra tu estilo</h1>
+
+                <p>
+                    Moda, zapatos y accesorios que te hacen
+                    sentir increíble en cada ocasión.
+                </p>
+
+                <a href="pages/catalogo.html" class="boton">
+                    Comprar ahora
+                </a>
+            </div>
+
+        </section>
+
+        <!-- Categorías principales -->
+        <section class="seccion">
+
+            <div class="titulo-seccion">
+                <h2>Explora nuestras categorías</h2>
+                <p>Encuentra todo lo que necesitas para completar tu estilo.</p>
+            </div>
+
+            <div class="categorias">
+
+                <a href="pages/catalogo.html?categoria=mujer"
+                   class="categoria">
+
+                    <img src="assets/img/mujer/jeans-wide-leg.png"
+                         alt="Ropa de mujer">
+
+                    <div class="categoria-contenido">
+                        <h3>Mujer</h3>
+                        <p>Descubre nuestra colección</p>
+                        <span>Ver categoría →</span>
+                    </div>
+
+                </a>
+
+                <a href="pages/catalogo.html?categoria=zapatos"
+                   class="categoria">
+
+                    <img src="assets/img/zapatos/zapatos1.jpg"
+                         alt="Zapatos para mujer">
+
+                    <div class="categoria-contenido">
+                        <h3>Zapatos</h3>
+                        <p>Encuentra tu par ideal</p>
+                        <span>Ver categoría →</span>
+                    </div>
+
+                </a>
+
+                <a href="pages/catalogo.html?categoria=accesorios"
+                   class="categoria">
+
+                    <div class="categoria-sin-imagen">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M4 7h16l1 14H3L4 7z"/>
+                            <path d="M8 9V6a4 4 0 0 1 8 0v3"/>
+                        </svg>
+                    </div>
+
+                    <div class="categoria-contenido">
+                        <h3>Accesorios</h3>
+                        <p>Complementa tu estilo</p>
+                        <span>Ver categoría →</span>
+                    </div>
+
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Productos destacados dinámicos -->
+        <section class="seccion seccion-novedades">
+
+            <div class="titulo-seccion">
+                <h2>Lo más nuevo</h2>
+                <p>Conoce las últimas novedades de nuestra tienda.</p>
+            </div>
+
+            <div class="productos" id="productos-destacados">
+                <!-- Los productos se cargarán desde index.js -->
+            </div>
+
+            <div class="ver-catalogo">
+                <a href="pages/catalogo.html" class="boton-secundario">
+                    Ver todos los productos
+                </a>
+            </div>
+
+        </section>
+
+        <!-- Invitación a crear una cuenta -->
+        <section class="comunidad">
+
+            <h2>Forma parte de PakaModa</h2>
+
+            <p>
+                Crea tu cuenta, guarda tus productos favoritos
+                y disfruta de una mejor experiencia de compra.
+            </p>
+
+            <a href="pages/login.html" class="boton">
+                Mi cuenta
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="pie">
+
+        <img src="assets/img/logo.png" alt="PakaModa">
+
+        <p>Moda que refleja tu personalidad.</p>
+
+        <nav class="menu-pie">
+            <a href="index.html">Inicio</a>
+            <a href="pages/catalogo.html">Catálogo</a>
+            <a href="pages/login.html">Mi cuenta</a>
+            <a href="pages/favoritos.html">Favoritos</a>
+            <a href="pages/carrito.html">Carrito</a>
+        </nav>
+
+        <p>&copy; 2026 PakaModa · Boutique femenina</p>
+
+    </footer>
+
+    <!-- Datos y funcionamiento -->
+    <script src="data/productos.js"></script>
+    <script src="js/index.js"></script>
 
 </body>
 </html>
