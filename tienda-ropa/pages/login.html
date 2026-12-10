@@ -1,42 +1,222 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Iniciar sesión | PakaModa</title>
-  <link rel="stylesheet" href="../css/login.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mi cuenta | PakaModa</title>
+
+    <link rel="stylesheet" href="../css/login.css">
 </head>
+
 <body>
 
-  <!-- Barra de promoción -->
-  <div class="promo">
-    <p>¡Únete ahora y recibe un 10% de descuento en tu próxima compra!</p>
-  </div>
-
-  <!-- Caja del login -->
-  <main class="contenedor">
-    <div class="caja-login">
-      <a href="../index.html">
-        <img src="../assets/img/logo.png" alt="PakaModa" class="logo">
-      </a>
-
-      <h1>Iniciar sesión</h1>
-
-      <form action="#">
-        <label for="correo">Correo electrónico</label>
-        <input type="email" id="correo" name="correo" placeholder="tucorreo@ejemplo.com" required>
-
-        <label for="contrasena">Contraseña</label>
-        <input type="password" id="contrasena" name="contrasena" placeholder="Tu contraseña" required>
-
-        <button type="submit" class="boton">Entrar</button>
-      </form>
-
-      <a href="#" class="enlace">¿Olvidaste tu contraseña?</a>
-      <p class="registro">¿No tienes cuenta? <a href="#">Regístrate</a></p>
-      <a href="../index.html" class="enlace">&larr; Volver a la tienda</a>
+    <!-- Barra de promoción -->
+    <div class="promo">
+        <p>¡Únete ahora y recibe un 10% de descuento en tu próxima compra!</p>
     </div>
-  </main>
+
+    <main class="contenedor">
+
+        <div class="caja-login">
+
+            <!-- Logo -->
+            <a href="../index.html">
+                <img src="../assets/img/logo.png"
+                     alt="PakaModa"
+                     class="logo">
+            </a>
+
+            <!-- Formulario de inicio de sesión -->
+            <section id="seccion-login">
+
+                <h1>Iniciar sesión</h1>
+
+                <p class="subtitulo">
+                    ¡Bienvenida de nuevo a PakaModa!
+                </p>
+
+                <form id="formulario-login">
+
+                    <label for="correo">
+                        Correo electrónico
+                    </label>
+
+                    <input type="email"
+                           id="correo"
+                           name="correo"
+                           placeholder="tucorreo@ejemplo.com"
+                           required>
+
+                    <label for="contrasena">
+                        Contraseña
+                    </label>
+
+                    <input type="password"
+                           id="contrasena"
+                           name="contrasena"
+                           placeholder="Tu contraseña"
+                           minlength="6"
+                           required>
+
+                    <button type="submit" class="boton">
+                        Iniciar sesión
+                    </button>
+
+                </form>
+
+                <p class="registro">
+                    ¿No tienes cuenta?
+                    <a href="#" id="mostrar-registro">
+                        Regístrate
+                    </a>
+                </p>
+
+            </section>
+
+            <!-- Formulario de registro -->
+            <section id="seccion-registro" hidden>
+
+                <h1>Crear cuenta</h1>
+
+                <p class="subtitulo">
+                    Forma parte de la comunidad PakaModa.
+                </p>
+
+                <form id="formulario-registro">
+
+                    <label for="nombre-registro">
+                        Nombre completo
+                    </label>
+
+                    <input type="text"
+                           id="nombre-registro"
+                           name="nombre"
+                           placeholder="Tu nombre completo"
+                           minlength="3"
+                           required>
+
+                    <label for="correo-registro">
+                        Correo electrónico
+                    </label>
+
+                    <input type="email"
+                           id="correo-registro"
+                           name="correo"
+                           placeholder="tucorreo@ejemplo.com"
+                           required>
+
+                    <label for="contrasena-registro">
+                        Contraseña
+                    </label>
+
+                    <input type="password"
+                           id="contrasena-registro"
+                           name="contrasena"
+                           placeholder="Mínimo 6 caracteres"
+                           minlength="6"
+                           required>
+
+                    <label for="confirmar-contrasena">
+                        Confirmar contraseña
+                    </label>
+
+                    <input type="password"
+                           id="confirmar-contrasena"
+                           placeholder="Repite tu contraseña"
+                           minlength="6"
+                           required>
+
+                    <button type="submit" class="boton">
+                        Crear cuenta
+                    </button>
+
+                </form>
+
+                <p class="registro">
+                    ¿Ya tienes cuenta?
+                    <a href="#" id="mostrar-login">
+                        Iniciar sesión
+                    </a>
+                </p>
+
+            </section>
+
+            <!-- Sesión iniciada -->
+            <section id="seccion-cuenta" hidden>
+
+                <div class="icono-cuenta">
+                    <svg viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.5">
+
+                        <circle cx="12" cy="8" r="4"/>
+
+                        <path d="M4 21v-2a8 8 0 0 1 16 0v2"/>
+
+                    </svg>
+                </div>
+
+                <h1>¡Bienvenida!</h1>
+
+                <h2 id="nombre-usuario"></h2>
+
+                <p id="correo-usuario"></p>
+
+                <p class="subtitulo">
+                    Disfruta de tu experiencia en PakaModa.
+                </p>
+
+                <a href="catalogo.html"
+                   class="boton boton-enlace">
+                    Explorar catálogo
+                </a>
+
+                <a href="favoritos.html"
+                   class="boton-secundario">
+                    Mis favoritos
+                </a>
+
+                <a href="carrito.html"
+                   class="boton-secundario">
+                    Mi carrito
+                </a>
+
+                <button type="button"
+                        id="cerrar-sesion"
+                        class="boton-secundario">
+
+                    Cerrar sesión
+
+                </button>
+
+            </section>
+
+            <!-- Mensajes -->
+            <div id="mensaje-login"
+                 class="mensaje-login"
+                 role="status"
+                 hidden>
+            </div>
+
+            <a href="../index.html" class="enlace">
+                &larr; Volver a la tienda
+            </a>
+
+            <p class="aviso-demo">
+                Sistema de demostración.
+                Utiliza únicamente datos ficticios.
+            </p>
+
+        </div>
+
+    </main>
+
+    <footer class="footer-login">
+        © 2026 PakaModa · Boutique femenina
+    </footer>
+
+    <script src="../js/login.js"></script>
 
 </body>
 </html>

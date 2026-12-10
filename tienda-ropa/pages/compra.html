@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Finalizar compra | PakaModa</title>
+
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/compra.css">
+</head>
+
+<body>
+
+    <!-- Barra de promoción -->
+    <div class="promo">
+        <p>¡Encuentra tu estilo con PakaModa!</p>
+    </div>
+
+    <!-- Encabezado -->
+    <header class="header">
+
+        <a href="../index.html" class="logo">
+            <img src="../assets/img/logo.png" alt="PakaModa">
+        </a>
+
+        <nav class="nav">
+            <a href="../index.html">INICIO</a>
+            <a href="catalogo.html?categoria=mujer">MUJER</a>
+            <a href="catalogo.html?categoria=zapatos">ZAPATOS</a>
+            <a href="catalogo.html?categoria=accesorios">ACCESORIOS</a>
+        </nav>
+
+        <div class="icons">
+
+            <a href="catalogo.html" aria-label="Buscar">
+                <svg viewBox="0 0 24 24">
+                    <circle cx="11" cy="11" r="7"/>
+                    <path d="M21 21l-5-5"/>
+                </svg>
+            </a>
+
+            <a href="login.html" aria-label="Mi cuenta">
+                <svg viewBox="0 0 24 24">
+                    <circle cx="12" cy="8" r="4"/>
+                    <path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/>
+                </svg>
+            </a>
+
+            <a href="favoritos.html" aria-label="Favoritos">
+                <svg viewBox="0 0 24 24">
+                    <path d="M12 21s-8-5.4-8-11a4.5 4.5 0 018-2.8A4.5 4.5 0 0120 10c0 5.6-8 11-8 11z"/>
+                </svg>
+            </a>
+
+            <a href="carrito.html" aria-label="Carrito">
+                <svg viewBox="0 0 24 24">
+                    <path d="M5 8h14l1 13H4L5 8z"/>
+                    <path d="M9 8V6a3 3 0 016 0v2"/>
+                </svg>
+            </a>
+
+        </div>
+
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="catalog">
+
+        <!-- Ruta de navegación -->
+        <div class="breadcrumb">
+            <a href="../index.html">Inicio</a> /
+            <a href="carrito.html">Carrito</a> /
+            <span>Finalizar compra</span>
+        </div>
+
+        <!-- Banner principal -->
+        <section class="compra-banner">
+
+            <svg viewBox="0 0 24 24">
+                <path d="M5 8h14l1 13H4L5 8z"/>
+                <path d="M9 8V6a3 3 0 016 0v2"/>
+            </svg>
+
+            <h1>Finalizar compra</h1>
+
+            <p>¡Estás a un paso de estrenar!</p>
+
+        </section>
+
+        <!-- Formulario y resumen -->
+        <form id="formulario-compra"
+              class="compra-contenido">
+
+            <div class="compra-formulario">
+
+                <!-- Datos personales -->
+                <section class="compra-seccion">
+
+                    <h2>1. Datos personales</h2>
+
+                    <div class="campo">
+
+                        <label for="nombre">
+                            Nombre completo *
+                        </label>
+
+                        <input type="text"
+                               id="nombre"
+                               name="nombre"
+                               placeholder="Escribe tu nombre completo"
+                               minlength="3"
+                               maxlength="100"
+                               required>
+
+                    </div>
+
+                    <div class="campo">
+
+                        <label for="correo">
+                            Correo electrónico *
+                        </label>
+
+                        <input type="email"
+                               id="correo"
+                               name="correo"
+                               placeholder="ejemplo@correo.com"
+                               required>
+
+                    </div>
+
+                    <div class="campo">
+
+                        <label for="telefono">
+                            Teléfono *
+                        </label>
+
+                        <input type="tel"
+                               id="telefono"
+                               name="telefono"
+                               placeholder="10 dígitos"
+                               inputmode="numeric"
+                               pattern="[0-9]{10}"
+                               maxlength="10"
+                               required>
+
+                    </div>
+
+                </section>
+
+                <!-- Dirección de envío -->
+                <section class="compra-seccion">
+
+                    <h2>2. Dirección de envío</h2>
+
+                    <div class="campo">
+
+                        <label for="calle">
+                            Calle y número *
+                        </label>
+
+                        <input type="text"
+                               id="calle"
+                               name="calle"
+                               placeholder="Calle y número exterior"
+                               required>
+
+                    </div>
+
+                    <div class="campo">
+
+                        <label for="colonia">
+                            Colonia *
+                        </label>
+
+                        <input type="text"
+                               id="colonia"
+                               name="colonia"
+                               placeholder="Nombre de la colonia"
+                               required>
+
+                    </div>
+
+                    <div class="campos-dobles">
+
+                        <div class="campo">
+
+                            <label for="ciudad">
+                                Ciudad *
+                            </label>
+
+                            <input type="text"
+                                   id="ciudad"
+                                   name="ciudad"
+                                   placeholder="Ciudad"
+                                   required>
+
+                        </div>
+
+                        <div class="campo">
+
+                            <label for="estado">
+                                Estado *
+                            </label>
+
+                            <input type="text"
+                                   id="estado"
+                                   name="estado"
+                                   placeholder="Estado"
+                                   required>
+
+                        </div>
+
+                    </div>
+
+                    <div class="campo">
+
+                        <label for="codigo-postal">
+                            Código postal *
+                        </label>
+
+                        <input type="text"
+                               id="codigo-postal"
+                               name="codigo-postal"
+                               placeholder="5 dígitos"
+                               inputmode="numeric"
+                               pattern="[0-9]{5}"
+                               maxlength="5"
+                               required>
+
+                    </div>
+
+                    <div class="campo">
+
+                        <label for="referencias">
+                            Referencias (opcional)
+                        </label>
+
+                        <textarea id="referencias"
+                                  name="referencias"
+                                  rows="3"
+                                  placeholder="Referencias para localizar el domicilio"></textarea>
+
+                    </div>
+
+                </section>
+
+                <!-- Método de pago -->
+                <section class="compra-seccion">
+
+                    <h2>3. Método de pago</h2>
+
+                    <p class="aviso-simulacion">
+                        Esta compra es una simulación.
+                        No se realizarán cargos reales.
+                    </p>
+
+                    <label class="metodo-pago">
+
+                        <input type="radio"
+                               name="pago"
+                               value="tarjeta"
+                               required>
+
+                        <svg viewBox="0 0 24 24">
+                            <rect x="2" y="5"
+                                  width="20" height="14"
+                                  rx="3"/>
+                            <path d="M2 10h20"/>
+                            <path d="M6 15h4"/>
+                        </svg>
+
+                        <div>
+                            <strong>Tarjeta bancaria</strong>
+                            <p>Pago simulado</p>
+                        </div>
+
+                    </label>
+
+                    <label class="metodo-pago">
+
+                        <input type="radio"
+                               name="pago"
+                               value="efectivo"
+                               required>
+
+                        <svg viewBox="0 0 24 24">
+                            <rect x="2" y="5"
+                                  width="20" height="14"
+                                  rx="2"/>
+                            <circle cx="12" cy="12" r="3"/>
+                            <path d="M5 12h1M18 12h1"/>
+                        </svg>
+
+                        <div>
+                            <strong>Pago en efectivo</strong>
+                            <p>Pago simulado</p>
+                        </div>
+
+                    </label>
+
+                </section>
+
+            </div>
+
+            <!-- Resumen del pedido -->
+            <aside class="compra-resumen">
+
+                <h2>Resumen del pedido</h2>
+
+                <div id="lista-compra">
+                </div>
+
+                <hr>
+
+                <div class="resumen-fila">
+
+                    <span>Productos</span>
+
+                    <span id="unidades-compra">
+                        0
+                    </span>
+
+                </div>
+
+                <div class="resumen-fila">
+
+                    <span>Subtotal</span>
+
+                    <span id="subtotal-compra">
+                        $0.00
+                    </span>
+
+                </div>
+
+                <hr>
+
+                <div class="resumen-fila resumen-total">
+
+                    <span>Total</span>
+
+                    <strong id="total-compra">
+                        $0.00
+                    </strong>
+
+                </div>
+
+                <p class="resumen-moneda">
+                    Precios expresados en MXN.
+                </p>
+
+                <button type="submit"
+                        id="confirmar-pedido"
+                        class="btn-confirmar"
+                        disabled>
+                    Confirmar pedido
+                </button>
+
+                <div class="compra-segura">
+
+                    <svg viewBox="0 0 24 24">
+                        <rect x="5" y="10"
+                              width="14" height="11"
+                              rx="2"/>
+                        <path d="M8 10V6a4 4 0 018 0v4"/>
+                    </svg>
+
+                    <span>Compra simulada</span>
+
+                </div>
+
+                <a href="carrito.html"
+                   class="btn-regresar">
+                    ← Regresar al carrito
+                </a>
+
+            </aside>
+
+        </form>
+
+        <!-- Mensajes de error -->
+        <p id="mensaje-compra"
+           class="mensaje-compra"
+           role="status"
+           hidden>
+        </p>
+
+        <!-- Carrito vacío -->
+        <section id="compra-vacia"
+                 class="compra-vacia"
+                 hidden>
+
+            <svg viewBox="0 0 24 24">
+                <path d="M5 8h14l1 13H4L5 8z"/>
+                <path d="M9 8V6a3 3 0 016 0v2"/>
+            </svg>
+
+            <h2>No tienes productos en tu carrito</h2>
+
+            <p>
+                Agrega productos antes de finalizar tu compra.
+            </p>
+
+            <a href="catalogo.html"
+               class="btn-explorar">
+                Explorar catálogo
+            </a>
+
+        </section>
+
+        <!-- Confirmación de compra -->
+        <section id="compra-exitosa"
+                 class="compra-exitosa"
+                 hidden>
+
+            <svg viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M7 12l3 3 7-7"/>
+            </svg>
+
+            <h2>¡Gracias por tu compra!</h2>
+
+            <p>
+                Tu pedido simulado se ha registrado correctamente.
+            </p>
+
+            <div class="pedido-confirmacion">
+
+                <p>Número de pedido</p>
+
+                <strong id="numero-pedido"></strong>
+
+                <p id="cliente-pedido"></p>
+
+                <p id="total-pedido"></p>
+
+                <p id="pago-pedido"></p>
+
+            </div>
+
+            <a href="catalogo.html"
+               class="btn-explorar">
+                Seguir comprando
+            </a>
+
+            <a href="../index.html"
+               class="btn-inicio">
+                Regresar al inicio
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="footer">
+
+        <img src="../assets/img/logo.png" alt="PakaModa">
+
+        <p>&copy; 2026 PakaModa · Boutique femenina</p>
+
+    </footer>
+
+    <!-- Datos y funcionalidades -->
+    <script src="../data/productos.js"></script>
+    <script src="../js/compra.js"></script>
+
+</body>
+</html>

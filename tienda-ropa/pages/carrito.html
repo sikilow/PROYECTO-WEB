@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mi carrito | PakaModa</title>
+
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/carrito.css">
+</head>
+
+<body>
+
+    <!-- Barra de promoción -->
+    <div class="promo">
+        <p>¡Encuentra tu estilo con PakaModa!</p>
+    </div>
+
+    <!-- Encabezado -->
+    <header class="header">
+
+        <a href="../index.html" class="logo">
+            <img src="../assets/img/logo.png" alt="PakaModa">
+        </a>
+
+        <nav class="nav">
+            <a href="../index.html">INICIO</a>
+            <a href="catalogo.html?categoria=mujer">MUJER</a>
+            <a href="catalogo.html?categoria=zapatos">ZAPATOS</a>
+            <a href="catalogo.html?categoria=accesorios">ACCESORIOS</a>
+        </nav>
+
+        <div class="icons">
+
+            <a href="catalogo.html" aria-label="Buscar">
+                <svg viewBox="0 0 24 24">
+                    <circle cx="11" cy="11" r="7"/>
+                    <path d="M21 21l-5-5"/>
+                </svg>
+            </a>
+
+            <a href="login.html" aria-label="Mi cuenta">
+                <svg viewBox="0 0 24 24">
+                    <circle cx="12" cy="8" r="4"/>
+                    <path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/>
+                </svg>
+            </a>
+
+            <a href="favoritos.html" aria-label="Favoritos">
+                <svg viewBox="0 0 24 24">
+                    <path d="M12 21s-8-5.4-8-11a4.5 4.5 0 018-2.8A4.5 4.5 0 0120 10c0 5.6-8 11-8 11z"/>
+                </svg>
+            </a>
+
+            <a href="carrito.html"
+               class="icono-activo"
+               aria-label="Carrito">
+                <svg viewBox="0 0 24 24">
+                    <path d="M5 8h14l1 13H4L5 8z"/>
+                    <path d="M9 8V6a3 3 0 016 0v2"/>
+                </svg>
+            </a>
+
+        </div>
+
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="catalog">
+
+        <!-- Ruta de navegación -->
+        <div class="breadcrumb">
+            <a href="../index.html">Inicio</a> /
+            <span>Mi carrito</span>
+        </div>
+
+        <!-- Banner -->
+        <section class="carrito-banner">
+
+            <svg viewBox="0 0 24 24">
+                <path d="M5 8h14l1 13H4L5 8z"/>
+                <path d="M9 8V6a3 3 0 016 0v2"/>
+            </svg>
+
+            <h1>Mi carrito</h1>
+
+            <p>Estás a un paso de estrenar tu estilo.</p>
+
+        </section>
+
+        <!-- Encabezado del carrito -->
+        <div class="carrito-encabezado">
+
+            <div>
+
+                <h2>Mis productos</h2>
+
+                <p id="contador-carrito">
+                    0 productos
+                </p>
+
+            </div>
+
+            <button type="button"
+                    id="vaciar-carrito"
+                    class="btn-vaciar"
+                    hidden>
+                Vaciar carrito
+            </button>
+
+        </div>
+
+        <!-- Contenedor de productos y resumen -->
+        <div id="contenido-carrito"
+             class="carrito-contenido">
+
+            <!-- Productos agregados -->
+            <section class="carrito-productos"
+                     aria-label="Productos del carrito">
+
+                <div id="lista-carrito">
+                </div>
+
+            </section>
+
+            <!-- Resumen de compra -->
+            <aside class="carrito-resumen">
+
+                <h2>Resumen de compra</h2>
+
+                <div class="resumen-fila">
+
+                    <span>Productos</span>
+
+                    <span id="total-unidades">
+                        0
+                    </span>
+
+                </div>
+
+                <div class="resumen-fila">
+
+                    <span>Subtotal</span>
+
+                    <span id="subtotal-carrito">
+                        $0.00
+                    </span>
+
+                </div>
+
+                <hr>
+
+                <div class="resumen-fila resumen-total">
+
+                    <span>Total</span>
+
+                    <strong id="total-carrito">
+                        $0.00
+                    </strong>
+
+                </div>
+
+                <p class="resumen-moneda">
+                    Precios expresados en MXN.
+                </p>
+
+                <button type="button"
+                        id="finalizar-compra"
+                        class="btn-finalizar"
+                        disabled>
+                    Finalizar compra
+                </button>
+
+                <a href="catalogo.html"
+                   class="btn-seguir">
+                    Seguir comprando
+                </a>
+
+                <div class="compra-segura">
+
+                    <svg viewBox="0 0 24 24">
+                        <rect x="5" y="10"
+                              width="14" height="11"
+                              rx="2"/>
+                        <path d="M8 10V6a4 4 0 018 0v4"/>
+                    </svg>
+
+                    <span>Compra simulada</span>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+        <!-- Carrito vacío -->
+        <section id="carrito-vacio"
+                 class="carrito-vacio"
+                 hidden>
+
+            <svg viewBox="0 0 24 24">
+                <path d="M5 8h14l1 13H4L5 8z"/>
+                <path d="M9 8V6a3 3 0 016 0v2"/>
+            </svg>
+
+            <h2>Tu carrito está vacío</h2>
+
+            <p>
+                Descubre nuestros productos y agrega
+                tus favoritos al carrito.
+            </p>
+
+            <a href="catalogo.html"
+               class="btn-explorar">
+                Explorar catálogo
+            </a>
+
+        </section>
+
+        <!-- Mensajes de confirmación -->
+        <p id="mensaje-carrito"
+           class="mensaje-carrito"
+           role="status"
+           hidden>
+        </p>
+
+        <!-- Regresar al catálogo -->
+        <div class="carrito-regresar">
+
+            <a href="catalogo.html">
+                ← Regresar al catálogo
+            </a>
+
+        </div>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="footer">
+
+        <img src="../assets/img/logo.png" alt="PakaModa">
+
+        <p>&copy; 2026 PakaModa · Boutique femenina</p>
+
+    </footer>
+
+    <!-- Datos y funcionalidades -->
+    <script src="../data/productos.js"></script>
+    <script src="../js/carrito.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,351 @@
+/* =========================================
+   PAKAMODA - DETALLE DEL PRODUCTO
+   ========================================= */
+
+[hidden] {
+    display: none !important;
+}
+
+/* Contenedor principal */
+
+.detalle-producto {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    max-width: 1150px;
+    margin: 35px auto 60px;
+    align-items: start;
+}
+
+/* Fotografía del producto */
+
+.producto-fotografia {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    background: #fce4ec;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.producto-fotografia img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.sin-imagen {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    color: #a56a7d;
+    font-size: 15px;
+}
+
+/* Etiqueta de producto nuevo */
+
+.producto-etiqueta {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    background: #ea2765;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Información del producto */
+
+.producto-informacion {
+    padding: 25px 0;
+}
+
+.producto-categoria {
+    color: #ea2765;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.producto-informacion h1 {
+    font-size: 36px;
+    line-height: 1.2;
+    color: #1a1a1a;
+    margin-bottom: 18px;
+}
+
+.producto-precio {
+    color: #ea2765;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.producto-descripcion {
+    color: #666666;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.producto-informacion hr {
+    border: none;
+    border-top: 1px solid #eadce1;
+    margin: 25px 0;
+}
+
+.producto-informacion h3 {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+/* Selección de tallas */
+
+.lista-tallas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.talla-btn {
+    min-width: 48px;
+    height: 45px;
+    padding: 0 12px;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #333333;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.talla-btn:hover {
+    border-color: #ea2765;
+    color: #ea2765;
+}
+
+.talla-btn.on {
+    background: #ea2765;
+    border-color: #ea2765;
+    color: #ffffff;
+}
+
+/* Selector de cantidad */
+
+.seccion-cantidad {
+    margin: 25px 0;
+}
+
+.selector-cantidad {
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.selector-cantidad button {
+    width: 45px;
+    height: 45px;
+    background: #fff5f8;
+    border: none;
+    font-size: 22px;
+    color: #ea2765;
+    cursor: pointer;
+}
+
+.selector-cantidad button:hover {
+    background: #ffbad0;
+}
+
+.selector-cantidad input {
+    width: 55px;
+    height: 45px;
+    border: none;
+    text-align: center;
+    background: #ffffff;
+    font-size: 16px;
+    appearance: textfield;
+    -moz-appearance: textfield;
+}
+
+.selector-cantidad input::-webkit-inner-spin-button,
+.selector-cantidad input::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Botones principales */
+
+.producto-acciones {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 30px;
+}
+
+.btn-carrito {
+    width: 100%;
+    padding: 17px;
+    background: #ea2765;
+    border: 1px solid #ea2765;
+    border-radius: 10px;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-carrito:hover {
+    background: #c91c52;
+}
+
+/* Botón de favoritos */
+
+.btn-favoritos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 15px;
+    background: #ffffff;
+    border: 1px solid #ea2765;
+    border-radius: 10px;
+    color: #ea2765;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-favoritos svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+}
+
+.btn-favoritos:hover {
+    background: #fff5f8;
+}
+
+.btn-favoritos.on {
+    background: #fff0f5;
+}
+
+.btn-favoritos.on svg {
+    fill: #ea2765;
+}
+
+/* Mensajes */
+
+.mensaje-error {
+    color: #c62828;
+    font-size: 13px;
+    margin: 10px 0;
+}
+
+.mensaje-confirmacion {
+    background: #e8f5e9;
+    color: #26743a;
+    border-radius: 8px;
+    padding: 15px;
+    font-size: 14px;
+    margin-top: 18px;
+}
+
+.mensaje-confirmacion.error {
+    background: #ffebee;
+    color: #c62828;
+}
+
+/* Regresar al catálogo */
+
+.regresar-catalogo {
+    display: inline-block;
+    color: #777777;
+    text-decoration: none;
+    font-size: 14px;
+    margin-top: 25px;
+}
+
+.regresar-catalogo:hover {
+    color: #ea2765;
+}
+
+/* Producto no encontrado */
+
+.producto-no-encontrado {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.producto-no-encontrado h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.producto-no-encontrado p {
+    color: #777777;
+    margin-bottom: 25px;
+}
+
+/* Iconos del encabezado */
+
+.icons a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #1a1a1a;
+}
+
+.icons a svg {
+    width: 23px;
+    height: 23px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+}
+
+.icons a:hover {
+    color: #ea2765;
+}
+
+/* Diseño adaptable a celulares */
+
+@media (max-width: 768px) {
+
+    .detalle-producto {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin: 20px auto 40px;
+    }
+
+    .producto-fotografia {
+        max-width: 500px;
+        margin: auto;
+    }
+
+    .producto-informacion {
+        padding: 10px 0;
+    }
+
+    .producto-informacion h1 {
+        font-size: 28px;
+    }
+
+    .producto-precio {
+        font-size: 25px;
+    }
+}

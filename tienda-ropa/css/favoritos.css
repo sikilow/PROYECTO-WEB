@@ -1,0 +1,351 @@
+/* =========================================
+   PAKAMODA - MIS FAVORITOS
+   ========================================= */
+
+[hidden] {
+    display: none !important;
+}
+
+/* Banner principal */
+
+.favoritos-banner {
+    background: linear-gradient(120deg, #ffbad0, #f55287);
+    border-radius: 16px;
+    padding: 40px 25px;
+    margin: 20px 0 35px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.favoritos-banner svg {
+    width: 45px;
+    height: 45px;
+    fill: none;
+    stroke: #ffffff;
+    stroke-width: 1.5;
+    margin-bottom: 12px;
+}
+
+.favoritos-banner h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.favoritos-banner p {
+    font-size: 16px;
+}
+
+/* Encabezado de productos */
+
+.favoritos-encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.favoritos-encabezado h2 {
+    font-size: 24px;
+    color: #1a1a1a;
+    margin-bottom: 8px;
+}
+
+#contador-favoritos {
+    font-size: 15px;
+    color: #777777;
+}
+
+/* Botón eliminar todos */
+
+.btn-eliminar-todos {
+    padding: 10px 18px;
+    background: #ffffff;
+    border: 1px solid #ea2765;
+    border-radius: 8px;
+    color: #ea2765;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-eliminar-todos:hover {
+    background: #ea2765;
+    color: #ffffff;
+}
+
+/* Tarjetas de productos */
+
+#lista-favoritos {
+    gap: 24px;
+    margin-bottom: 30px;
+}
+
+#lista-favoritos .card {
+    min-width: 0;
+    transition: transform 0.2s;
+}
+
+#lista-favoritos .card:hover {
+    transform: translateY(-4px);
+}
+
+#lista-favoritos .card__img {
+    position: relative;
+    aspect-ratio: 3 / 4;
+    background: #fce4ec;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+#lista-favoritos .card__img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+#lista-favoritos .card h3 {
+    font-size: 16px;
+    margin: 12px 0 8px;
+}
+
+#lista-favoritos .card p {
+    color: #ea2765;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+/* Productos sin fotografía */
+
+.sin-imagen {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    color: #a56a7d;
+    font-size: 14px;
+}
+
+/* Etiqueta de novedades */
+
+.producto-etiqueta {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    padding: 6px 12px;
+    background: #ea2765;
+    color: #ffffff;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Corazón para eliminar favoritos */
+
+#lista-favoritos .fav {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    bottom: auto;
+    width: 38px;
+    height: 38px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #ffffff;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+#lista-favoritos .fav svg {
+    width: 22px;
+    height: 22px;
+    fill: #ea2765;
+    stroke: #ea2765;
+    stroke-width: 1.5;
+}
+
+#lista-favoritos .fav:hover {
+    background: #ffbad0;
+}
+
+/* Tallas */
+
+.producto-tallas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 12px 0;
+}
+
+.producto-tallas span {
+    padding: 4px 8px;
+    border: 1px solid #dddddd;
+    border-radius: 5px;
+    font-size: 12px;
+    color: #555555;
+}
+
+/* Botón ver producto */
+
+.btn-detalle {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    padding: 12px;
+    margin-top: 12px;
+    background: #ea2765;
+    color: #ffffff;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.btn-detalle:hover {
+    background: #c91c52;
+}
+
+/* Pantalla sin favoritos */
+
+.favoritos-vacios {
+    text-align: center;
+    padding: 65px 20px;
+    background: #fff5f8;
+    border: 1px dashed #ffbad0;
+    border-radius: 16px;
+    margin: 25px 0;
+}
+
+.favoritos-vacios svg {
+    width: 65px;
+    height: 65px;
+    fill: none;
+    stroke: #ea2765;
+    stroke-width: 1.2;
+    margin-bottom: 20px;
+}
+
+.favoritos-vacios h2 {
+    font-size: 26px;
+    color: #333333;
+    margin-bottom: 15px;
+}
+
+.favoritos-vacios p {
+    color: #777777;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.btn-explorar {
+    display: inline-block;
+    padding: 14px 25px;
+    background: #ea2765;
+    color: #ffffff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-explorar:hover {
+    background: #c91c52;
+}
+
+/* Mensaje de confirmación */
+
+.mensaje-favoritos {
+    background: #e8f5e9;
+    color: #26743a;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 20px 0;
+    font-size: 14px;
+}
+
+.mensaje-favoritos.error {
+    background: #ffebee;
+    color: #c62828;
+}
+
+/* Regresar al catálogo */
+
+.favoritos-regresar {
+    margin: 30px 0;
+}
+
+.favoritos-regresar a {
+    color: #777777;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.favoritos-regresar a:hover {
+    color: #ea2765;
+}
+
+/* Iconos del encabezado */
+
+.icons a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #1a1a1a;
+}
+
+.icons a svg {
+    width: 23px;
+    height: 23px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+}
+
+.icons a:hover,
+.icons a.icono-activo {
+    color: #ea2765;
+}
+
+.icons a.icono-activo svg {
+    fill: #ea2765;
+}
+
+/* Diseño adaptable */
+
+@media (max-width: 768px) {
+
+    .favoritos-banner {
+        padding: 30px 15px;
+    }
+
+    .favoritos-banner h1 {
+        font-size: 28px;
+    }
+
+    .favoritos-banner p {
+        font-size: 14px;
+    }
+
+    .favoritos-encabezado h2 {
+        font-size: 20px;
+    }
+
+    #lista-favoritos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .favoritos-vacios h2 {
+        font-size: 22px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    #lista-favoritos {
+        grid-template-columns: 1fr;
+    }
+}
