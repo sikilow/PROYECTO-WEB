@@ -6,14 +6,40 @@ const productos = [
     // MUJER
     // =====================================
 
+       // =====================================
+    // MUJER
+    // =====================================
+
     {
         id: 1,
         nombre: "Top básico rosa",
         categoria: "mujer",
         subcategoria: "blusas-tops",
         precio: 199,
-        descripcion: "Top básico de color rosa.",
-        imagen: "",
+        descripcion: "Top básico de color rosa, ideal para crear conjuntos casuales y modernos. Combínalo con jeans, faldas o pantalones de vestir.",
+        imagen: "../assets/img/mujer/top-rosa.png",
+        tallas: ["XS", "S", "M", "L"],
+        nuevo: true
+    },
+    {
+        id: 10,
+        nombre: "Camiseta blanca",
+        categoria: "mujer",
+        subcategoria: "blusas-tops",
+        precio: 179,
+        descripcion: "Camiseta blanca de estilo clásico y versátil. Una prenda básica para complementar cualquier conjunto de uso diario.",
+        imagen: "../assets/img/mujer/camiseta-blanca.png",
+        tallas: ["XS", "S", "M", "L", "XL"],
+        nuevo: false
+    },
+    {
+        id: 13,
+        nombre: "Blusa de satén",
+        categoria: "mujer",
+        subcategoria: "blusas-tops",
+        precio: 329,
+        descripcion: "Blusa de satén con acabado elegante y delicado, ideal para ocasiones especiales o conjuntos de estilo formal.",
+        imagen: "../assets/img/mujer/blusa-saten.png",
         tallas: ["XS", "S", "M", "L"],
         nuevo: true
     },
@@ -23,8 +49,8 @@ const productos = [
         categoria: "mujer",
         subcategoria: "pantalones-jeans",
         precio: 449,
-        descripcion: "Pantalón de vestir para mujer.",
-        imagen: "",
+        descripcion: "Pantalón de vestir de estilo elegante y moderno. Perfecto para crear conjuntos formales y casuales.",
+        imagen: "../assets/img/mujer/pantalon-vestir.png",
         tallas: ["S", "M", "L", "XL"],
         nuevo: false
     },
@@ -34,32 +60,10 @@ const productos = [
         categoria: "mujer",
         subcategoria: "pantalones-jeans",
         precio: 549,
-        descripcion: "Jeans de mezclilla de corte amplio.",
+        descripcion: "Jeans de mezclilla de corte amplio que ofrecen un estilo moderno y relajado. Ideales para combinar con tops y blusas.",
         imagen: "../assets/img/mujer/jeans-wide-leg.png",
         tallas: ["XS", "S", "M", "L"],
         nuevo: true
-    },
-    {
-        id: 4,
-        nombre: "Falda plisada",
-        categoria: "mujer",
-        subcategoria: "vestidos-faldas",
-        precio: 379,
-        descripcion: "Falda con diseño plisado.",
-        imagen: "../assets/img/mujer/falda-plisada.png",
-        tallas: ["S", "M", "L"],
-        nuevo: false
-    },
-    {
-        id: 10,
-        nombre: "Camiseta blanca",
-        categoria: "mujer",
-        subcategoria: "blusas-tops",
-        precio: 179,
-        descripcion: "Camiseta básica de color blanco.",
-        imagen: "",
-        tallas: ["XS", "S", "M", "L", "XL"],
-        nuevo: false
     },
     {
         id: 11,
@@ -67,8 +71,19 @@ const productos = [
         categoria: "mujer",
         subcategoria: "pantalones-jeans",
         precio: 499,
-        descripcion: "Jeans clásicos de corte recto.",
+        descripcion: "Jeans clásicos de corte recto, versátiles y fáciles de combinar para diferentes ocasiones.",
         imagen: "../assets/img/mujer/jeans-rectos.png",
+        tallas: ["S", "M", "L"],
+        nuevo: false
+    },
+    {
+        id: 4,
+        nombre: "Falda plisada",
+        categoria: "mujer",
+        subcategoria: "vestidos-faldas",
+        precio: 379,
+        descripcion: "Falda con diseño plisado que aporta movimiento y elegancia. Ideal para conjuntos femeninos y modernos.",
+        imagen: "../assets/img/mujer/falda-plisada.png",
         tallas: ["S", "M", "L"],
         nuevo: false
     },
@@ -78,8 +93,85 @@ const productos = [
         categoria: "mujer",
         subcategoria: "vestidos-faldas",
         precio: 349,
-        descripcion: "Falda casual de mezclilla.",
+        descripcion: "Falda casual de mezclilla con un estilo juvenil y versátil, perfecta para combinar con camisetas y tops.",
         imagen: "../assets/img/mujer/falda-mezclilla.png",
+        tallas: ["XS", "S", "M", "L"],
+        nuevo: true
+    },
+    {
+        id: 14,
+        nombre: "Vestido floral",
+        categoria: "mujer",
+        subcategoria: "vestidos-faldas",
+        precio: 499,
+        descripcion: "Vestido con estampado floral de estilo femenino y fresco, ideal para paseos, reuniones y ocasiones casuales.",
+        imagen: "../assets/img/mujer/vestido-floral.png",
+        tallas: ["XS", "S", "M", "L", "XL"],
+        nuevo: true
+    },
+        {
+        id: 15,
+        nombre: "Top asimétrico negro",
+        categoria: "mujer",
+        subcategoria: "blusas-tops",
+        precio: 249,
+        descripcion: "Top negro de un solo hombro con diseño asimétrico y ajuste moderno. Ideal para crear conjuntos juveniles y elegantes.",
+        imagen: "../assets/img/mujer/top-asimetrico.png",
+        tallas: ["XS", "S", "M", "L"],
+        nuevo: true
+    },
+    {
+        id: 16,
+        nombre: "Top corset de mezclilla",
+        categoria: "mujer",
+        subcategoria: "blusas-tops",
+        precio: 349,
+        descripcion: "Top de mezclilla azul claro estilo corset, con costuras decorativas y diseño ajustado. Perfecto para un look urbano y juvenil.",
+        imagen: "../assets/img/mujer/top-corset-mezclilla.png",
+        tallas: ["XS", "S", "M", "L"],
+        nuevo: true
+    },
+    {
+        id: 17,
+        nombre: "Pantalón cargo",
+        categoria: "mujer",
+        subcategoria: "pantalones-jeans",
+        precio: 479,
+        descripcion: "Pantalón cargo verde olivo de corte amplio con bolsillos laterales. Ideal para conjuntos urbanos y relajados.",
+        imagen: "../assets/img/mujer/pantalon-cargo.png",
+        tallas: ["XS", "S", "M", "L", "XL"],
+        nuevo: true
+    },
+    {
+        id: 18,
+        nombre: "Jeans flare negros",
+        categoria: "mujer",
+        subcategoria: "pantalones-jeans",
+        precio: 529,
+        descripcion: "Jeans negros de tiro alto y corte acampanado. Una prenda moderna y versátil para conjuntos casuales o elegantes.",
+        imagen: "../assets/img/mujer/jeans-flare-negros.png",
+        tallas: ["XS", "S", "M", "L", "XL"],
+        nuevo: true
+    },
+    {
+        id: 19,
+        nombre: "Vestido corto negro",
+        categoria: "mujer",
+        subcategoria: "vestidos-faldas",
+        precio: 459,
+        descripcion: "Vestido corto negro con escote cuadrado y diseño ajustado. Ideal para fiestas, reuniones y salidas especiales.",
+        imagen: "../assets/img/mujer/vestido-negro.png",
+        tallas: ["XS", "S", "M", "L"],
+        nuevo: true
+    },
+    {
+        id: 20,
+        nombre: "Falda satinada vino",
+        categoria: "mujer",
+        subcategoria: "vestidos-faldas",
+        precio: 399,
+        descripcion: "Falda midi de satén color vino con caída fluida y acabado brillante. Perfecta para crear conjuntos modernos y sofisticados.",
+        imagen: "../assets/img/mujer/falda-satinada-vino.png",
         tallas: ["XS", "S", "M", "L"],
         nuevo: true
     },
