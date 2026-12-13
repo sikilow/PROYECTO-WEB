@@ -78,11 +78,21 @@
 /* Distribución del carrito */
 
 .carrito-contenido {
-    display: grid;
-    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
     gap: 30px;
     align-items: start;
     margin-bottom: 40px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.carrito-contenido > :first-child {
+    flex: 2 1 460px;
+    min-width: 0;
+}
+
+.carrito-contenido > :last-child {
+    flex: 1 1 230px;
+    min-width: 0;
 }
 
 #lista-carrito {
@@ -94,14 +104,23 @@
 /* Tarjetas de productos */
 
 .carrito-item {
-    display: grid;
-    grid-template-columns: 120px minmax(0, 1fr) auto;
     gap: 20px;
     align-items: center;
     padding: 20px;
     background: #ffffff;
     border: 1px solid #eadce1;
     border-radius: 12px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.carrito-item > :nth-child(2) {
+    flex: 1 1 140px;
+    min-width: 0;
+}
+
+.carrito-item > :last-child {
+    margin-left: auto;
 }
 
 .carrito-imagen {
@@ -446,53 +465,4 @@
 .icons a:hover,
 .icons a.icono-activo {
     color: #ea2765;
-}
-
-/* Diseño adaptable */
-
-@media (max-width: 900px) {
-
-    .carrito-contenido {
-        grid-template-columns: 1fr;
-    }
-
-    .carrito-banner h1 {
-        font-size: 28px;
-    }
-
-    .carrito-resumen {
-        padding: 20px;
-    }
-}
-
-@media (max-width: 550px) {
-
-    .carrito-item {
-        grid-template-columns: 85px minmax(0, 1fr);
-        padding: 12px;
-        gap: 12px;
-    }
-
-    .carrito-imagen {
-        width: 85px;
-        height: 115px;
-    }
-
-    .carrito-info h3 {
-        font-size: 15px;
-    }
-
-    .carrito-acciones {
-        grid-column: 1 / -1;
-        flex-direction: row-reverse;
-        align-items: center;
-    }
-
-    .carrito-banner {
-        padding: 30px 15px;
-    }
-
-    .carrito-vacio h2 {
-        font-size: 22px;
-    }
 }

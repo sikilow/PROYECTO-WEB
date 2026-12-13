@@ -263,28 +263,3 @@ input::placeholder {
     color: #8b4960;
     font-size: 13px;
 }
-
-/* Diseño adaptable */
-
-@media (max-width: 500px) {
-
-    .contenedor {
-        padding: 25px 15px;
-    }
-
-    .caja-login {
-        padding: 25px;
-    }
-
-    .caja-login h1 {
-        font-size: 25px;
-    }
-
-    .logo {
-        height: 85px;
-    }
-
-    .promo {
-        font-size: 12px;
-    }
-}

@@ -58,10 +58,11 @@ img {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 25px;
     padding: 12px 5%;
     background: white;
     border-bottom: 1px solid #f2e1e7;
+    flex-wrap: wrap;
+    gap: 12px 25px;
 }
 
 .logo img {
@@ -73,7 +74,8 @@ img {
 .menu {
     display: flex;
     align-items: center;
-    gap: 30px;
+    flex-wrap: wrap;
+    gap: 4px 30px;
 }
 
 .menu a {
@@ -312,9 +314,14 @@ img {
 /* CATEGORÍAS */
 
 .categorias {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
     gap: 25px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.categorias > * {
+    flex: 1 1 260px;
+    min-width: 0;
 }
 
 .categoria {
@@ -387,9 +394,14 @@ img {
 }
 
 .productos {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
     gap: 25px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.productos > * {
+    flex: 0 0 max(calc(25% - 19px), min(45%, 220px));
+    min-width: 0;
 }
 
 .producto {
@@ -557,98 +569,4 @@ img {
 
 .menu-pie a:hover {
     color: var(--rosa-fuerte);
-}
-
-/* DISEÑO RESPONSIVO */
-
-@media (max-width: 1000px) {
-
-    .encabezado {
-        flex-wrap: wrap;
-    }
-
-    .menu {
-        order: 3;
-        width: 100%;
-        justify-content: center;
-    }
-
-    .productos {
-        grid-template-columns: repeat(3, 1fr);
-    }
-
-    .categoria img,
-    .categoria-sin-imagen {
-        height: 240px;
-    }
-}
-
-@media (max-width: 700px) {
-
-    .encabezado {
-        padding: 12px 20px;
-        gap: 15px;
-    }
-
-    .logo img {
-        height: 60px;
-    }
-
-    .acciones {
-        gap: 15px;
-    }
-
-    .acciones svg {
-        width: 21px;
-        height: 21px;
-    }
-
-    .menu {
-        gap: 18px;
-        flex-wrap: wrap;
-    }
-
-    .menu a {
-        font-size: 11px;
-        letter-spacing: 0.5px;
-    }
-
-    .banner {
-        min-height: 340px;
-        padding: 45px 25px;
-    }
-
-    .banner p {
-        font-size: 16px;
-    }
-
-    .seccion {
-        padding: 40px 20px;
-    }
-
-    .titulo-seccion h2 {
-        font-size: 25px;
-    }
-
-    .categorias {
-        grid-template-columns: 1fr;
-    }
-
-    .categoria img,
-    .categoria-sin-imagen {
-        height: 280px;
-    }
-
-    .productos {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 15px;
-    }
-
-    .producto h3 {
-        font-size: 14px;
-    }
-
-    .comunidad h2 {
-        font-size: 26px;
-    }
 }

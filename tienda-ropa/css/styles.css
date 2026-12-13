@@ -74,10 +74,11 @@ button {
 .header {
     display: flex;
     align-items: center;
-    gap: 40px;
     padding: 10px 24px;
     border-bottom: 1px solid var(--rosa-claro);
     background: var(--blanco);
+    flex-wrap: wrap;
+    gap: 12px 40px;
 }
 
 .logo img {
@@ -88,8 +89,9 @@ button {
 
 .nav {
     display: flex;
-    gap: 32px;
-    flex: 1;
+    flex-wrap: wrap;
+    gap: 8px 32px;
+    flex: 1 1 360px;
 }
 
 .nav a {
@@ -110,6 +112,7 @@ button {
 .icons {
     display: flex;
     gap: 22px;
+    margin-left: auto;
 }
 
 .icons svg {
@@ -214,9 +217,14 @@ button {
 }
 
 .grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
     gap: 24px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.grid > * {
+    flex: 0 0 max(calc(25% - 18px), min(45%, 220px));
+    min-width: 0;
 }
 
 .card__img {
