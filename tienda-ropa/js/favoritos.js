@@ -10,7 +10,6 @@ const vacios = document.getElementById("favoritos-vacios");
 const eliminarTodos = document.getElementById("eliminar-todos");
 const mensaje = document.getElementById("mensaje-favoritos");
 
-// Formato de moneda mexicana
 
 const moneda = new Intl.NumberFormat("es-MX", {
     style: "currency",

@@ -244,64 +244,80 @@
                     </div>
 
                 </section>
+<!-- Método de pago -->
+<section class="compra-seccion">
 
-                <!-- Método de pago -->
-                <section class="compra-seccion">
+    <h2>3. Método de pago</h2>
 
-                    <h2>3. Método de pago</h2>
+    <p class="aviso-simulacion">
+        Esta compra es una simulación.
+        No se realizarán cargos reales.
+    </p>
 
-                    <p class="aviso-simulacion">
-                        Esta compra es una simulación.
-                        No se realizarán cargos reales.
-                    </p>
+    <label class="metodo-pago">
 
-                    <label class="metodo-pago">
+        <input type="radio"
+               name="pago"
+               value="Tarjeta bancaria"
+               required>
 
-                        <input type="radio"
-                               name="pago"
-                               value="tarjeta"
-                               required>
+        <svg viewBox="0 0 24 24">
+            <rect x="2" y="5"
+                  width="20" height="14"
+                  rx="3"/>
+            <path d="M2 10h20"/>
+            <path d="M6 15h4"/>
+        </svg>
 
-                        <svg viewBox="0 0 24 24">
-                            <rect x="2" y="5"
-                                  width="20" height="14"
-                                  rx="3"/>
-                            <path d="M2 10h20"/>
-                            <path d="M6 15h4"/>
-                        </svg>
+        <div>
+            <strong>Tarjeta bancaria</strong>
+        </div>
 
-                        <div>
-                            <strong>Tarjeta bancaria</strong>
-                            <p>Pago simulado</p>
-                        </div>
+    </label>
 
-                    </label>
+    <label class="metodo-pago">
 
-                    <label class="metodo-pago">
+        <input type="radio"
+               name="pago"
+               value="Tarjeta de crédito"
+               required>
 
-                        <input type="radio"
-                               name="pago"
-                               value="efectivo"
-                               required>
+        <svg viewBox="0 0 24 24">
+            <rect x="2" y="5"
+                  width="20" height="14"
+                  rx="3"/>
+            <path d="M2 10h20"/>
+            <path d="M14 15h4"/>
+        </svg>
 
-                        <svg viewBox="0 0 24 24">
-                            <rect x="2" y="5"
-                                  width="20" height="14"
-                                  rx="2"/>
-                            <circle cx="12" cy="12" r="3"/>
-                            <path d="M5 12h1M18 12h1"/>
-                        </svg>
+        <div>
+            <strong>Tarjeta de crédito</strong>
+        </div>
 
-                        <div>
-                            <strong>Pago en efectivo</strong>
-                            <p>Pago simulado</p>
-                        </div>
+    </label>
 
-                    </label>
+    <label class="metodo-pago">
 
-                </section>
+        <input type="radio"
+               name="pago"
+               value="Pago en Oxxo"
+               required>
 
-            </div>
+        <svg viewBox="0 0 24 24">
+            <rect x="2" y="5"
+                  width="20" height="14"
+                  rx="2"/>
+            <circle cx="12" cy="12" r="3"/>
+            <path d="M5 12h1M18 12h1"/>
+        </svg>
+
+        <div>
+            <strong>Pago en Oxxo</strong>
+        </div>
+
+    </label>
+
+</section>
 
             <!-- Resumen del pedido -->
             <aside class="compra-resumen">
@@ -356,19 +372,6 @@
                     Confirmar pedido
                 </button>
 
-                <div class="compra-segura">
-
-                    <svg viewBox="0 0 24 24">
-                        <rect x="5" y="10"
-                              width="14" height="11"
-                              rx="2"/>
-                        <path d="M8 10V6a4 4 0 018 0v4"/>
-                    </svg>
-
-                    <span>Compra simulada</span>
-
-                </div>
-
                 <a href="carrito.html"
                    class="btn-regresar">
                     ← Regresar al carrito
@@ -421,7 +424,7 @@
             <h2>¡Gracias por tu compra!</h2>
 
             <p>
-                Tu pedido simulado se ha registrado correctamente.
+                Tu pedido se ha registrado correctamente.
             </p>
 
             <div class="pedido-confirmacion">
