@@ -16,7 +16,8 @@ const subcategorias = {
         ["todos", "Ver todo"],
         ["blusas-tops", "Blusas y tops"],
         ["pantalones-jeans", "Pantalones y jeans"],
-        ["vestidos-faldas", "Vestidos y faldas"]
+        ["vestidos-faldas", "Vestidos y faldas"],
+        ["chamarras-conjuntos", "Chamarras y conjuntos"]
     ],
     zapatos: [
         ["todos", "Ver todo"],

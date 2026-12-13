@@ -176,6 +176,107 @@ const productos = [
         nuevo: true
     },
 
+    // Prendas agregadas por Fernanda
+    {
+        id: 21,
+        nombre: "Blusa blanca de botones",
+        categoria: "mujer",
+        subcategoria: "blusas-tops",
+        precio: 299,
+        descripcion: "Blusa blanca de botones, clásica y fresca. Funciona igual para la oficina que para un look casual.",
+        imagen: "../assets/img/mujer/blusa-blanca-de-botones.webp",
+        tallas: ["S", "M", "L", "XL"],
+        nuevo: false
+    },
+    {
+        id: 22,
+        nombre: "Blusa con olanes",
+        categoria: "mujer",
+        subcategoria: "blusas-tops",
+        precio: 349,
+        descripcion: "Blusa con olanes de estilo romántico y femenino. Ideal para combinar con faldas o jeans.",
+        imagen: "../assets/img/mujer/blusa-con-olanes.jpg",
+        tallas: ["XS", "S", "M"],
+        nuevo: false
+    },
+    {
+        id: 23,
+        nombre: "Short de mezclilla",
+        categoria: "mujer",
+        subcategoria: "pantalones-jeans",
+        precio: 299,
+        descripcion: "Short de mezclilla cómodo y juvenil, perfecto para días calurosos.",
+        imagen: "../assets/img/mujer/short-de-mezclilla.jpg",
+        tallas: ["XS", "S", "M"],
+        nuevo: false
+    },
+    {
+        id: 24,
+        nombre: "Leggings deportivos",
+        categoria: "mujer",
+        subcategoria: "pantalones-jeans",
+        precio: 329,
+        descripcion: "Leggings deportivos elásticos y cómodos, ideales para hacer ejercicio o para un look deportivo.",
+        imagen: "../assets/img/mujer/leggings-deportivos.webp",
+        tallas: ["XS", "S", "M", "L"],
+        nuevo: false
+    },
+    {
+        id: 25,
+        nombre: "Vestido midi negro",
+        categoria: "mujer",
+        subcategoria: "vestidos-faldas",
+        precio: 599,
+        descripcion: "Vestido midi negro de estilo elegante, fácil de combinar para cenas y eventos.",
+        imagen: "../assets/img/mujer/vestido-midi-negro.jpg",
+        tallas: ["S", "M", "L", "XL"],
+        nuevo: false
+    },
+    {
+        id: 26,
+        nombre: "Vestido de lino",
+        categoria: "mujer",
+        subcategoria: "vestidos-faldas",
+        precio: 549,
+        descripcion: "Vestido de lino ligero y fresco, perfecto para paseos y días de verano.",
+        imagen: "../assets/img/mujer/vestido-de-lino.jpg",
+        tallas: ["XS", "S", "M"],
+        nuevo: false
+    },
+    {
+        id: 27,
+        nombre: "Conjunto casual",
+        categoria: "mujer",
+        subcategoria: "chamarras-conjuntos",
+        precio: 649,
+        descripcion: "Conjunto casual de dos piezas, cómodo y listo para usar en el día a día.",
+        imagen: "../assets/img/mujer/conjunto-casual.jpg",
+        tallas: ["S", "M", "L", "XL"],
+        nuevo: false
+    },
+    {
+        id: 28,
+        nombre: "Chamarra de mezclilla",
+        categoria: "mujer",
+        subcategoria: "chamarras-conjuntos",
+        precio: 699,
+        descripcion: "Chamarra de mezclilla clásica que nunca pasa de moda. Ideal para las tardes frescas.",
+        imagen: "../assets/img/mujer/chamarra-de-mezclilla.avif",
+        tallas: ["S", "M", "L"],
+        nuevo: false
+    },
+    {
+        id: 29,
+        nombre: "Suéter tejido",
+        categoria: "mujer",
+        subcategoria: "chamarras-conjuntos",
+        precio: 399,
+        descripcion: "Suéter tejido suave y calientito para los días de frío.",
+        imagen: "../assets/img/mujer/sueter-tejido.avif",
+        tallas: ["S", "M", "L", "XL"],
+        nuevo: false
+    },
+
     // =====================================
     // ZAPATOS
     // =====================================
@@ -303,6 +404,17 @@ const productos = [
         precio: 549,
         descripcion: "Bolso de estilo cruzado.",
         imagen: "",
+        tallas: [],
+        nuevo: false
+    },
+    {
+        id: 206,
+        nombre: "Bolso gris",
+        categoria: "accesorios",
+        subcategoria: "bolsas",
+        precio: 399,
+        descripcion: "Bolso gris de diseño sencillo y elegante, fácil de combinar.",
+        imagen: "../assets/img/accesorios/bolso-gris.jpg",
         tallas: [],
         nuevo: false
     }

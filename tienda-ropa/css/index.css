@@ -145,6 +145,87 @@ img {
     text-align: center;
 }
 
+/* BIENVENIDA (Fernanda) */
+
+.bienvenida {
+    min-height: calc(100vh - 140px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 40px;
+    padding: 60px 24px;
+    text-align: center;
+
+    background-color: #ffbad0;
+    background-image: url("../assets/img/fondodebienvenida.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.bienvenida__etiqueta {
+    display: block;
+    margin-bottom: 12px;
+    color: #ea2765;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.bienvenida h1 {
+    margin: 0 0 12px 0;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 56px;
+    font-weight: 600;
+}
+
+.bienvenida h1 span {
+    color: #ea2765;
+}
+
+.bienvenida p {
+    margin: 0 0 30px 0;
+    font-size: 18px;
+}
+
+.bienvenida__botones {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+/* Círculos blancos de decoración en el banner */
+.banner {
+    position: relative;
+    overflow: hidden;
+}
+
+.banner::before,
+.banner::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+}
+
+.banner::before {
+    width: 260px;
+    height: 260px;
+    top: -80px;
+    right: 120px;
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.banner::after {
+    width: 160px;
+    height: 160px;
+    bottom: -50px;
+    right: 30px;
+    border: 3px solid rgba(255, 255, 255, 0.5);
+}
+
+.banner-contenido {
+    position: relative;
+}
+
 /* BANNER PRINCIPAL */
 
 .banner {
