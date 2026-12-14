@@ -1,4 +1,5 @@
 // PAKAMODA - Catálogo general de productos
+// Este archivo se reescribe desde el panel de administración
 
 const productos = [
     {
@@ -87,13 +88,11 @@ const productos = [
         "nombre": "Jeans rectos",
         "categoria": "mujer",
         "subcategoria": "pantalones-jeans",
-        "precio": 499,
+        "precio": 399,
         "descripcion": "Jeans clásicos de corte recto, versátiles y fáciles de combinar para diferentes ocasiones.",
         "imagen": "../assets/img/mujer/jeans-rectos.png",
         "tallas": [
-            "S",
-            "M",
-            "L"
+            "S"
         ],
         "nuevo": false
     },
@@ -479,77 +478,87 @@ const productos = [
         ],
         "nuevo": false
     },
-   
-    // =====================================
-    // ACCESORIOS
-    // =====================================
-
     {
-        id: 201,
-        nombre: "Bolso bucket",
-        categoria: "accesorios",
-        subcategoria: "bolsas",
-        precio: 899,
-        descripcion: "Bolso estilo bucket.",
-        imagen: "../assets/img/accesorios/bucket.avif",
-        tallas: [],
-        nuevo: false
+        "id": 201,
+        "nombre": "Bolso bucket",
+        "categoria": "accesorios",
+        "subcategoria": "bolsas",
+        "precio": 899,
+        "descripcion": "Bolso estilo bucket.",
+        "imagen": "../assets/img/accesorios/bucket.avif",
+        "tallas": [],
+        "nuevo": false
     },
     {
-        id: 202,
-        nombre: "Collar con dije de corazón",
-        categoria: "accesorios",
-        subcategoria: "joyeria",
-        precio: 199,
-        descripcion: "Collar con dije en forma de corazón.",
-        imagen: "../assets/img/accesorios/collar_corazoo.avif",
-        tallas: [],
-        nuevo: false
+        "id": 202,
+        "nombre": "Collar con dije de corazón",
+        "categoria": "accesorios",
+        "subcategoria": "joyeria",
+        "precio": 199,
+        "descripcion": "Collar con dije en forma de corazón.",
+        "imagen": "../assets/img/accesorios/collar_corazoo.avif",
+        "tallas": [],
+        "nuevo": false
     },
     {
-        id: 203,
-        nombre: "Lentes de sol cat-eye",
-        categoria: "accesorios",
-        subcategoria: "lentes",
-        precio: 249,
-        descripcion: "Lentes de sol estilo cat-eye.",
-        imagen: "../assets/img/accesorios/lenteseye.avif",
-        tallas: [],
-        nuevo: false
+        "id": 203,
+        "nombre": "Lentes de sol cat-eye",
+        "categoria": "accesorios",
+        "subcategoria": "lentes",
+        "precio": 249,
+        "descripcion": "Lentes de sol estilo cat-eye.",
+        "imagen": "../assets/img/accesorios/lenteseye.avif",
+        "tallas": [],
+        "nuevo": false
     },
     {
-        id: 204,
-        nombre: "Aretes de aro dorados",
-        categoria: "accesorios",
-        subcategoria: "joyeria",
-        precio: 149,
-        descripcion: "Aretes de aro de color dorado.",
-        imagen: "../assets/img/accesorios/aretesdorados.jpg",
-        tallas: [],
-        nuevo: false
+        "id": 204,
+        "nombre": "Aretes de aro dorados",
+        "categoria": "accesorios",
+        "subcategoria": "joyeria",
+        "precio": 149,
+        "descripcion": "Aretes de aro de color dorado.",
+        "imagen": "../assets/img/accesorios/aretesdorados.jpg",
+        "tallas": [],
+        "nuevo": false
     },
     {
-        id: 205,
-        nombre: "Bolso crossbody",
-        categoria: "accesorios",
-        subcategoria: "bolsas",
-        precio: 549,
-        descripcion: "Bolso de estilo cruzado.",
-        imagen: "../assets/img/accesorios/bolsocrossbody.avif",
-        tallas: [],
-        nuevo: false
+        "id": 205,
+        "nombre": "Bolso crossbody",
+        "categoria": "accesorios",
+        "subcategoria": "bolsas",
+        "precio": 549,
+        "descripcion": "Bolso de estilo cruzado.",
+        "imagen": "../assets/img/accesorios/bolsocrossbody.avif",
+        "tallas": [],
+        "nuevo": false
     },
     {
-        id: 206,
-        nombre: "Bolso gris",
-        categoria: "accesorios",
-        subcategoria: "bolsas",
-        precio: 399,
-        descripcion: "Bolso gris de diseño sencillo y elegante, fácil de combinar.",
-        imagen: "../assets/img/accesorios/bolso-gris.jpg",
-        tallas: [],
-        nuevo: false
+        "id": 206,
+        "nombre": "Bolso gris",
+        "categoria": "accesorios",
+        "subcategoria": "bolsas",
+        "precio": 399,
+        "descripcion": "Bolso gris de diseño sencillo y elegante, fácil de combinar.",
+        "imagen": "../assets/img/accesorios/bolso-gris.jpg",
+        "tallas": [],
+        "nuevo": false
+    },
+    {
+        "id": 207,
+        "nombre": "Top de verano blanco",
+        "categoria": "mujer",
+        "subcategoria": "blusas-tops",
+        "precio": 8000,
+        "descripcion": "top de color blanco para dama",
+        "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC_euSlHbjxyumqeHjZPK97qbhAzLTtOcXeKEj8VYQXw&s=10",
+        "tallas": [
+            "S"
+        ],
+        "nuevo": false
     }
 ];
+
+const ultimoIdProducto = 207;
 
 if (typeof module !== "undefined") module.exports = productos;
