@@ -543,19 +543,6 @@ const productos = [
         "imagen": "../assets/img/accesorios/bolso-gris.jpg",
         "tallas": [],
         "nuevo": false
-    },
-    {
-        "id": 207,
-        "nombre": "Top de verano blanco",
-        "categoria": "mujer",
-        "subcategoria": "blusas-tops",
-        "precio": 8000,
-        "descripcion": "top de color blanco para dama",
-        "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC_euSlHbjxyumqeHjZPK97qbhAzLTtOcXeKEj8VYQXw&s=10",
-        "tallas": [
-            "S"
-        ],
-        "nuevo": false
     }
 ];
 
