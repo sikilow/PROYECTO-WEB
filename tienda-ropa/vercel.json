@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/productos", "destination": "/api/productos" },
+    { "source": "/productos/:id", "destination": "/api/productos?id=:id" },
+    { "source": "/productos-actuales.js", "destination": "/api/productos?formato=js" }
+  ]
+}

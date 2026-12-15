@@ -187,15 +187,25 @@ function mostrarProductos() {
 
 
 // Metodo para hacer las peticiones y avisar si fallan
-async function solicitar(url, opciones) {
+async function solicitar(url, opciones = {}) {
   let res;
   try {
-    res = await fetch(url, opciones);
+    const clave = encodeURIComponent(sessionStorage.getItem('clavePanel') || '');
+    res = await fetch(url, { ...opciones, headers: { ...opciones.headers, 'x-clave': clave } });
   } catch {
     throw new Error('No hay conexión con el servidor. Ejecuta "npm start" y abre http://localhost:3000/panel.html');
   }
 
   const data = await res.json().catch(() => ({}));
+
+  // En Vercel se pide una contraseña para modificar productos
+  if (res.status === 401) {
+    const nueva = prompt(`${data.mensaje}. Escribe la contraseña del panel:`);
+    if (nueva) {
+      sessionStorage.setItem('clavePanel', nueva);
+      return solicitar(url, opciones);
+    }
+  }
   if (!res.ok) throw new Error(data.mensaje || 'No se pudo completar la operación.');
 
   return data;

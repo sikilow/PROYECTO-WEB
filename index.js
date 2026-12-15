@@ -1,71 +1,35 @@
-// API de productos de PakaModa
+// API de productos de PakaModa (en tu computadora)
 const express = require('express');
 const path = require('path');
-const { leer, ultimoId, guardar, validar } = require('./productos-store');
+const { leer, ultimoId, guardar } = require('./tienda-ropa/api/_productos-store');
+const { atender, comoScript } = require('./tienda-ropa/api/_operaciones');
 
 function crearApp(rutaDatos) {
     const app = express();
+
+    // Aquí los cambios sí se guardan en el archivo
+    const almacen = {
+        leer: () => leer(rutaDatos),
+        ultimoId: () => ultimoId(rutaDatos),
+        guardar: lista => guardar(rutaDatos, lista)
+    };
+
+    const responder = (req, res) => {
+        const { estado, cuerpo } = atender(
+            { metodo: req.method, id: req.params.id, datos: req.body }, almacen);
+        res.status(estado).json(cuerpo);
+    };
 
     //Middleware para recibir JSON
     app.use(express.json());
     app.use(express.static(path.join(__dirname, 'tienda-ropa')));
 
-    const noEncontrado = res =>
-        res.status(404).json({ mensaje: 'Producto no encontrado' });
-
-    //READ - Obtener todos los productos
-    app.get('/productos', (req, res) => {
-        res.json({ mensaje: 'Lista de productos', datos: leer(rutaDatos) });
+    app.get('/productos-actuales.js', (req, res) => {
+        res.type('js').send(comoScript(leer(rutaDatos)));
     });
 
-    //READ - Obtener un producto por ID
-    app.get('/productos/:id', (req, res) => {
-        const producto = leer(rutaDatos).find(p => p.id === Number(req.params.id));
-        if (!producto) return noEncontrado(res);
-        res.json(producto);
-    });
-
-    //CREATE - Agregar un producto
-    app.post('/productos', (req, res) => {
-        const { producto, error } = validar(req.body);
-        if (error) return res.status(400).json({ mensaje: error });
-
-        const productos = leer(rutaDatos);
-        const id = ultimoId(rutaDatos) + 1;
-        const creado = { id, ...producto };
-
-        productos.push(creado);
-        guardar(rutaDatos, productos);
-
-        res.status(201).json({ mensaje: 'Producto agregado correctamente', datos: creado });
-    });
-
-    //UPDATE - Modificar un producto
-    app.put('/productos/:id', (req, res) => {
-        const productos = leer(rutaDatos);
-        const indice = productos.findIndex(p => p.id === Number(req.params.id));
-        if (indice === -1) return noEncontrado(res);
-
-        const { producto, error } = validar(req.body);
-        if (error) return res.status(400).json({ mensaje: error });
-
-        productos[indice] = { id: productos[indice].id, ...producto };
-        guardar(rutaDatos, productos);
-
-        res.json({ mensaje: 'Producto actualizado correctamente', datos: productos[indice] });
-    });
-
-    //DELETE - Eliminar un producto
-    app.delete('/productos/:id', (req, res) => {
-        const productos = leer(rutaDatos);
-        const indice = productos.findIndex(p => p.id === Number(req.params.id));
-        if (indice === -1) return noEncontrado(res);
-
-        productos.splice(indice, 1);
-        guardar(rutaDatos, productos);
-
-        res.json({ mensaje: 'Producto eliminado correctamente' });
-    });
+    app.route('/productos').get(responder).post(responder);
+    app.route('/productos/:id').get(responder).put(responder).delete(responder);
 
     //Errores (JSON mal formado o fallo al leer o guardar)
     app.use((error, req, res, next) => {
