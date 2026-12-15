@@ -26,17 +26,6 @@ module.exports = (req, res) => {
         return res.status(200).send(comoScript(lista));
     }
 
-    // Para agregar, editar o eliminar se pide la contraseña del panel
-    if (req.method !== 'GET') {
-        const clave = process.env.CLAVE_PANEL;
-        if (!clave) {
-            return res.status(503).json({ mensaje: 'Falta configurar CLAVE_PANEL en Vercel' });
-        }
-        if (req.headers['x-clave'] !== encodeURIComponent(clave)) {
-            return res.status(401).json({ mensaje: 'Contraseña incorrecta' });
-        }
-    }
-
     let datos;
     try {
         datos = req.body;
